@@ -6643,10 +6643,10 @@
 30	unos	uno	NOUN	NN	Gender=Masc|Number=Plur	28	obl	_	_
 31	a	a	ADP	IN	_	32	case	_	_
 32	otros	otro	NOUN	NN	Gender=Masc|Number=Plur	30	nmod	_	_
-33	acerca	acerca	ADV	RB	ExtPos=ADP	36	case	_	_
-34	de	de	ADP	IN	_	33	fixed	_	_
+33	acerca	acerca	ADV	RB	_	28	advmod	_	_
+34	de	de	ADP	IN	_	36	case	_	_
 35	sus	su	PRON	DTP$	Gender=Masc|Number=Plur|Person=3|Poss=Yes|PronType=Prs	36	det	_	_
-36	planes	plan	NOUN	NN	Gender=Masc|Number=Plur	28	obl	_	_
+36	planes	plan	NOUN	NN	Gender=Masc|Number=Plur	33	obl	_	_
 37	y	y	CCONJ	CC	_	38	cc	_	_
 38	ambiciones	ambición	NOUN	NN	Gender=Fem|Number=Plur	36	conj	_	SpaceAfter=No
 39	.	.	PUNCT	.	PunctType=Peri	13	punct	_	_
@@ -7464,9 +7464,9 @@
 6	que	que	SCONJ	IN	_	17	mark	_	_
 7	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
 8	preocupación	preocupación	NOUN	NN	Gender=Fem|Number=Sing	17	nsubj	_	_
-9	acerca	acerca	ADV	RB	ExtPos=ADP	11	case	_	_
-10	de	de	ADP	IN	_	9	fixed	_	_
-11	asumir	asumir	VERB	VB	VerbForm=Inf	8	xcomp	_	_
+9	acerca	acerca	ADV	RB	_	8	xcomp	_	_
+10	de	de	ADP	IN	_	11	case	_	_
+11	asumir	asumir	VERB	VB	VerbForm=Inf	9	obl	_	_
 12	nuevas	nuevo	ADJ	JJ	Gender=Fem|Number=Plur	13	amod	_	_
 13	cargas	carga	NOUN	NN	Gender=Fem|Number=Plur	11	obj	_	_
 14	económicas	económico	ADJ	JJ	Gender=Fem|Number=Plur	13	amod	_	_
@@ -10503,10 +10503,10 @@
 2	para	para	ADP	IN	_	3	case	_	_
 3	CNN	CNN	PROPN	NNP	Number=Sing	1	obl	_	_
 4	Style	style	NOUN	NN	Number=Sing	3	flat:name	_	Proper=True
-5	acerca	acerca	ADV	RB	ExtPos=ADP	8	case	_	_
-6	de	de	ADP	IN	_	5	fixed	_	_
+5	acerca	acerca	ADV	RB	_	1	advmod	_	_
+6	de	de	ADP	IN	_	8	case	_	_
 7	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
-8	experiencia	experiencia	NOUN	NN	Gender=Fem|Number=Sing	1	obl	_	SpaceAfter=No
+8	experiencia	experiencia	NOUN	NN	Gender=Fem|Number=Sing	5	obl	_	SpaceAfter=No
 9	.	.	PUNCT	.	PunctType=Peri	1	punct	_	_
 
 # sent_id = n01149027
@@ -10807,10 +10807,10 @@
 7	las	el	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	9	det	_	_
 8	pequeñas	pequeño	ADJ	JJ	Gender=Fem|Number=Plur	9	amod	_	_
 9	islas	isla	NOUN	NN	Gender=Fem|Number=Plur	2	nsubj	_	_
-10	frente	frente	NOUN	NN	ExtPos=ADP|Gender=Fem|Number=Sing	13	case	_	_
-11	a	a	ADP	IN	_	10	fixed	_	_
+10	frente	frente	NOUN	NN	Gender=Fem|Number=Sing	9	nmod	_	_
+11	a	a	ADP	IN	_	13	case	_	_
 12	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
-13	costa	costa	NOUN	NN	Gender=Fem|Number=Sing	9	nmod	_	_
+13	costa	costa	NOUN	NN	Gender=Fem|Number=Sing	10	obl	_	_
 14	de	de	ADP	IN	_	16	case	_	_
 15	Baja	bajo	ADJ	JJ	Gender=Fem|Number=Sing	16	amod	_	Proper=True
 16	California	California	PROPN	NNP	Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No
@@ -16071,9 +16071,9 @@
 8	Bronce	bronce	NOUN	NN	Gender=Masc|Number=Sing	6	nmod	_	Proper=True
 9	fue	ser	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	aux:pass	_	_
 10	construido	construir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
-11	alrededor	alrededor	ADV	RB	ExtPos=ADV	13	advmod	_	_
-12	de	de	ADP	IN	_	11	fixed	_	_
-13	1900	1900	NUM	CD	Gender=Masc|NumForm=Digit|NumType=Card	10	obl:tmod	_	_
+11	alrededor	alrededor	ADV	RB	_	10	obl:tmod	_	_
+12	de	de	ADP	IN	_	13	case	_	_
+13	1900	1900	NUM	CD	Gender=Masc|NumForm=Digit|NumType=Card	11	obl	_	_
 14	a.	antes	ADV	RB	Abbr=Yes	13	advmod	_	_
 15	C.	Cristo	PROPN	NNP	Abbr=Yes|Gender=Masc|Number=Sing	14	obl	_	_
 16	y	y	CCONJ	CC	_	17	cc	_	_
@@ -16086,11 +16086,11 @@
 23	vivía	vivir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	21	acl:relcl	_	_
 24	cerca	cerca	ADV	RB	_	23	advmod	_	_
 25	hasta	hasta	ADP	IN	_	29	case	_	_
-26	alrededor	alrededor	ADV	RB	ExtPos=ADV	29	advmod	_	_
+26	alrededor	alrededor	ADV	RB	_	18	advmod	_	_
 27-28	del	_	_	_	_	_	_	_	_
-27	de	de	ADP	INDT	_	26	fixed	_	_
+27	de	de	ADP	INDT	_	29	case	_	_
 28	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
-29	año	año	NOUN	NN	Gender=Masc|Number=Sing	18	obl	_	_
+29	año	año	NOUN	NN	Gender=Masc|Number=Sing	26	obl	_	_
 30	700	700	NUM	CD	Gender=Masc|NumForm=Digit|NumType=Card	29	appos	_	_
 31	a.	antes	ADV	RB	Abbr=Yes	30	advmod	_	_
 32	C	Cristo	PROPN	NNP	Abbr=Yes|Gender=Masc|Number=Sing	31	obl	_	SpaceAfter=No
@@ -17401,10 +17401,10 @@
 8	había	haber	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	aux	_	_
 9	descendido	descender	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
 10	a	a	ADP	IN	_	14	case	_	_
-11	alrededor	alrededor	ADV	RB	ExtPos=ADV	14	advmod	_	_
-12	de	de	ADP	IN	_	11	fixed	_	_
+11	alrededor	alrededor	ADV	RB	_	9	advmod	_	_
+12	de	de	ADP	IN	_	14	case	_	_
 13	168 000	168000	NUM	CD	Gender=Fem|NumForm=Digit|NumType=Card	14	nummod	_	_
-14	personas	persona	NOUN	NN	Gender=Fem|Number=Plur	9	obl	_	SpaceAfter=No
+14	personas	persona	NOUN	NN	Gender=Fem|Number=Plur	11	obl	_	SpaceAfter=No
 15	.	.	PUNCT	.	PunctType=Peri	9	punct	_	_
 
 # newdoc id = w01087
@@ -17488,11 +17488,11 @@
 3	de	de	ADP	IN	_	5	case	_	_
 4	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	información	información	NOUN	NN	Gender=Fem|Number=Sing	2	nmod	_	_
-6	acerca	acerca	ADV	RB	ExtPos=ADP	9	case	_	_
+6	acerca	acerca	ADV	RB	_	10	advmod	_	_
 7-8	del	_	_	_	_	_	_	_	_
-7	de	de	ADP	INDT	_	6	fixed	_	_
+7	de	de	ADP	INDT	_	9	case	_	_
 8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
-9	periodo	periodo	NOUN	NN	Gender=Masc|Number=Sing	10	obl	_	_
+9	periodo	periodo	NOUN	NN	Gender=Masc|Number=Sing	6	obl	_	_
 10	proviene	provener	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 11	de	de	ADP	IN	_	13	case	_	_
 12	los	el	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
@@ -17517,10 +17517,10 @@
 3	época	época	NOUN	NN	Gender=Fem|Number=Sing	5	obl	_	_
 4	solo	solo	ADV	RB	_	5	advmod	_	_
 5	había	haber	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
-6	alrededor	alrededor	ADV	RB	ExtPos=ADV	9	advmod	_	_
-7	de	de	ADP	IN	_	6	fixed	_	_
+6	alrededor	alrededor	ADV	RB	_	5	obj	_	_
+7	de	de	ADP	IN	_	9	case	_	_
 8	cuarenta	cuarenta	NUM	CD	Gender=Fem|NumForm=Word|NumType=Card	9	nummod	_	_
-9	familias	familia	NOUN	NN	Gender=Fem|Number=Plur	5	obj	_	_
+9	familias	familia	NOUN	NN	Gender=Fem|Number=Plur	6	obl	_	_
 10	viviendo	vivir	VERB	VBG	VerbForm=Ger	9	acl	_	_
 11	ahí	ahí	ADV	RB	_	10	advmod	_	_
 12	con	con	ADP	IN	_	15	case	_	_
@@ -19468,9 +19468,9 @@
 5	no	no	ADV	RB	Polarity=Neg	6	advmod	_	_
 6	ficción	ficción	NOUN	NN	Gender=Fem|Number=Sing	3	nmod	_	_
 7	es	ser	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-8	acerca	acerca	ADV	RB	ExtPos=ADP	10	case	_	_
-9	de	de	ADP	IN	_	8	fixed	_	_
-10	Margaret	Margaret	PROPN	NNP	Gender=Fem|Number=Sing	7	obl	_	_
+8	acerca	acerca	ADV	RB	_	7	advmod	_	_
+9	de	de	ADP	IN	_	10	case	_	_
+10	Margaret	Margaret	PROPN	NNP	Gender=Fem|Number=Sing	8	obl	_	_
 11	Douglas	Douglas	PROPN	NNP	Gender=Fem|Number=Sing	10	flat:name	_	SpaceAfter=No
 12	,	,	PUNCT	,	PunctType=Comm	14	punct	_	_
 13	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
@@ -21714,13 +21714,13 @@
 7	entregado	entregar	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
 8	poca	poco	DET	DT	Gender=Fem|Number=Sing|NumType=Card|PronType=Ind	9	det	_	_
 9	información	información	NOUN	NN	Gender=Fem|Number=Sing	7	obj	_	_
-10	acerca	acerca	ADV	RB	ExtPos=ADP	16	case	_	_
-11	de	de	ADP	IN	_	10	fixed	_	_
+10	acerca	acerca	ADV	RB	_	7	advmod	_	_
+11	de	de	ADP	IN	_	16	case	_	_
 12	su	su	PRON	DTP$	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	16	det	_	_
 13	próximo	próximo	ADJ	JJ	Gender=Masc|Number=Sing	16	amod	_	_
 14	y	y	CCONJ	CC	_	15	cc	_	_
 15	tercer	tercero	ADJ	JJ	Gender=Masc|Number=Sing|NumType=Ord	13	conj	_	_
-16	álbum	álbum	NOUN	NN	Gender=Masc|Number=Sing	7	obl	_	_
+16	álbum	álbum	NOUN	NN	Gender=Masc|Number=Sing	10	obl	_	_
 17	de	de	ADP	IN	_	18	case	_	_
 18	estudio	estudio	NOUN	NN	Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
 19	.	.	PUNCT	.	PunctType=Peri	7	punct	_	_
@@ -25178,11 +25178,11 @@
 1	Se	él	PRON	SE	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	compound:prt	_	_
 2	halla	hallar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	solo	solo	ADJ	JJ	Gender=Masc|Number=Sing	2	xcomp	_	_
-4	frente	frente	NOUN	NN	ExtPos=ADP|Gender=Fem|Number=Sing	7	case	_	_
+4	frente	frente	NOUN	NN	Gender=Fem|Number=Sing	2	advmod	_	_
 5-6	al	_	_	_	_	_	_	_	_
-5	a	a	ADP	INDT	_	4	fixed	_	_
+5	a	a	ADP	INDT	_	7	case	_	_
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
-7	público	público	NOUN	NN	Gender=Masc|Number=Sing	2	obl	_	_
+7	público	público	NOUN	NN	Gender=Masc|Number=Sing	4	obl	_	_
 8	y	y	CCONJ	CC	_	14	cc	_	SpaceAfter=No
 9	,	,	PUNCT	,	PunctType=Comm	8	punct	_	_
 10	en	en	ADP	IN	_	14	discourse	_	_
@@ -27155,11 +27155,11 @@
 # text = Desde alrededor del siglo 8 a. C., los estados de las ciudades empezaron a aparecer: pequeños territorios con gobiernos autónomos y sus propios sistemas políticos.
 # text_en = From about the 8th century BC city states began to appear: small, self-governing territories with their own political systems.
 1	Desde	desde	ADP	IN	_	5	case	_	_
-2	alrededor	alrededor	ADV	RB	ExtPos=ADV	5	advmod	_	_
+2	alrededor	alrededor	ADV	RB	_	15	advmod	_	_
 3-4	del	_	_	_	_	_	_	_	_
-3	de	de	ADP	INDT	_	2	fixed	_	_
+3	de	de	ADP	INDT	_	5	case	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
-5	siglo	siglo	NOUN	NN	Gender=Masc|Number=Sing	15	obl	_	_
+5	siglo	siglo	NOUN	NN	Gender=Masc|Number=Sing	2	obl	_	_
 6	8	8	NUM	CD	Gender=Masc|NumForm=Digit|NumType=Card	5	appos	_	_
 7	a.	antes	ADV	RB	Abbr=Yes	6	advmod	_	_
 8	C.	Cristo	PROPN	NNP	Abbr=Yes|Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No

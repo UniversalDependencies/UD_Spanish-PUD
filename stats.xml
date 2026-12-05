@@ -16,7 +16,7 @@
   <!-- Statistics of universal POS tags. The comments show the most frequent lemmas. -->
   <tags unique="17">
     <tag name="ADJ">1487</tag><!-- nuevo, primero, gran, último, mayor, unido, británico, nacional, grande, propio -->
-    <tag name="ADP">3830</tag><!-- de, en, a, por, con, para, que, entre, durante, sobre -->
+    <tag name="ADP">3817</tag><!-- de, en, a, por, con, para, que, entre, durante, sobre -->
     <tag name="ADV">879</tag><!-- no, más, también, cuando, antes, después, ya, muy, donde, solo -->
     <tag name="AUX">635</tag><!-- ser, haber, estar, poder, deber, do, soler -->
     <tag name="CCONJ">582</tag><!-- y, pero, o, e, ni, and -->
@@ -28,7 +28,7 @@
     <tag name="PRON">1053</tag><!-- él, que, su, yo, cual, quien, algo, tanto, tú, cuál -->
     <tag name="PROPN">1252</tag><!-- Cristo, China, Trump, mediterráneo, Europa, Hong, Italia, Kong, Albania, Australia -->
     <tag name="PUNCT">2290</tag><!-- ,, ., ", (, ), :, ;, -, ?, ¿ -->
-    <tag name="SCONJ">404</tag><!-- que, como, si, mientras, aunque, porque, a, de, hasta, para -->
+    <tag name="SCONJ">417</tag><!-- que, como, si, mientras, aunque, porque, a, de, hasta, para -->
     <tag name="SYM">21</tag><!-- % -->
     <tag name="VERB">2269</tag><!-- tener, hacer, decir, ser, estar, haber, dar, empezar, establecer, ir -->
     <tag name="X">7</tag><!-- bjórr, ey, kven, maiorum, meänkieli, mos, oblast -->
@@ -48,8 +48,8 @@
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">145</feat><!-- más, mayor, menos, mejores, mejor, mayores, peor, Stranger, menor, menores -->
     <feat name="Degree" value="Pos" upos="ADJ">2</feat><!-- American, Talking -->
     <feat name="Degree" value="Sup" upos="ADJ">5</feat><!-- máxima, pésimo -->
-    <feat name="ExtPos" value="ADP" upos="ADP,ADV,NOUN,VERB">36</feat><!-- a, debido, acerca, junto, en, De, frente, para -->
-    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,SCONJ,VERB">47</feat><!-- a, Mientras, alrededor, hoy, per, por, puede, sobre, Claro, Más -->
+    <feat name="ExtPos" value="ADP" upos="ADP,ADV,VERB">28</feat><!-- a, debido, junto, en, De, para -->
+    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,SCONJ,VERB">42</feat><!-- a, Mientras, hoy, per, por, puede, sobre, Claro, Más, Tal -->
     <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,CCONJ">9</feat><!-- así, a, o -->
     <feat name="ExtPos" value="SCONJ" upos="ADV,DET,SCONJ,VERB">27</feat><!-- ya, mientras, hasta, como, debido, para, una, En, a, así -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,ADV,AUX,DET,INTJ,NOUN,NUM,PART,PRON,PROPN,PUNCT,SCONJ,VERB,X">67</feat><!-- The, My, News, Really, You, cápita, per, -, American, Anyway -->
@@ -112,12 +112,12 @@
     <dep name="acl">125</dep>
     <dep name="acl:relcl">244</dep>
     <dep name="advcl">180</dep>
-    <dep name="advmod">817</dep>
+    <dep name="advmod">821</dep>
     <dep name="amod">1311</dep>
     <dep name="appos">320</dep>
     <dep name="aux">301</dep>
     <dep name="aux:pass">94</dep>
-    <dep name="case">3750</dep>
+    <dep name="case">3755</dep>
     <dep name="cc">570</dep>
     <dep name="cc:preconj">12</dep>
     <dep name="ccomp">150</dep>
@@ -134,7 +134,7 @@
     <dep name="expl">1</dep>
     <dep name="expl:pass">120</dep>
     <dep name="expl:pv">3</dep>
-    <dep name="fixed">200</dep>
+    <dep name="fixed">187</dep>
     <dep name="flat">1</dep>
     <dep name="flat:name">200</dep>
     <dep name="mark">354</dep>
@@ -143,7 +143,7 @@
     <dep name="nsubj:pass">165</dep>
     <dep name="nummod">191</dep>
     <dep name="obj">783</dep>
-    <dep name="obl">1531</dep>
+    <dep name="obl">1535</dep>
     <dep name="obl:agent">62</dep>
     <dep name="obl:arg">53</dep>
     <dep name="obl:tmod">67</dep>
