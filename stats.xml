@@ -117,7 +117,7 @@
     <dep name="appos">320</dep>
     <dep name="aux">301</dep>
     <dep name="aux:pass">94</dep>
-    <dep name="case">3755</dep>
+    <dep name="case">3774</dep>
     <dep name="cc">570</dep>
     <dep name="cc:preconj">12</dep>
     <dep name="ccomp">150</dep>
@@ -134,7 +134,7 @@
     <dep name="expl">1</dep>
     <dep name="expl:pass">120</dep>
     <dep name="expl:pv">3</dep>
-    <dep name="fixed">187</dep>
+    <dep name="fixed">168</dep>
     <dep name="flat">1</dep>
     <dep name="flat:name">200</dep>
     <dep name="mark">354</dep>

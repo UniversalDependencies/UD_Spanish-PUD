@@ -76,8 +76,8 @@
 # parallel_id = pud/n01002017
 # text = Sin embargo, el candidato del Partido Republicano rompió con la retórica precedente sobre la restricción de la inmigración y afirmó que si fuese presidente reconocería a un "gran número" inmigrantes legales mediante un "sistema de méritos".
 # text_en = But in a break from his past rhetoric about curtailing immigration, the GOP nominee proclaimed that as president he would allow “tremendous numbers” of legal immigrants based on a “merit system.”
-1	Sin	sin	ADP	IN	_	10	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	10	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	candidato	candidato	NOUN	NN	Gender=Masc|Number=Sing	10	nsubj	_	_
@@ -1028,8 +1028,8 @@
 # parallel_id = pud/n01017005
 # text = Sin embargo, un experto en viajes advirtió que el acceso a internet durante los vuelos no solía ser fiable y que era poco probable que influenciase a los pasajeros en la elección de la aerolínea.
 # text_en = But one travel expert warned in-flight internet was often unreliable and was unlikely to influence travellers' airline choices.
-1	Sin	sin	ADP	IN	_	8	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	8	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	un	uno	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	experto	experto	NOUN	NN	Gender=Masc|Number=Sing	8	nsubj	_	_
@@ -1204,8 +1204,8 @@
 # parallel_id = pud/n01019005
 # text = Sin embargo, algunos expertos en seguridad cuestionaron la necesidad del curso y las intenciones detrás del mismo.
 # text_en = But some security experts raised questions about the need for the course and the intent behind it.
-1	Sin	sin	ADP	IN	_	8	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	8	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	algunos	alguno	DET	DT	Gender=Masc|Number=Plur|PronType=Ind	5	det	_	_
 5	expertos	experto	NOUN	NN	Gender=Masc|Number=Plur	8	nsubj	_	_
@@ -2326,8 +2326,8 @@
 # parallel_id = pud/n01032032
 # text = Sin embargo, hay muchos miembros de la asamblea legislativa con profundas creencias religiosas que se oponen a cualquier nueva legislación.
 # text_en = However there are many MLAs with deeply-held religious beliefs who oppose any new legislation.
-1	Sin	sin	ADP	IN	_	4	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	4	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	hay	haber	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 5	muchos	mucho	DET	DT	Gender=Masc|Number=Plur|NumType=Card|PronType=Ind	6	det	_	_
@@ -2415,8 +2415,8 @@
 # parallel_id = pud/n01033021
 # text = Sin embargo, no se pudo encontrar esta tendencia en otros tejidos que no están directamente expuestos, como el de la vejiga.
 # text_en = However, they could not find this same pattern in tissues such as the bladder, which are not directly exposed.
-1	Sin	sin	ADP	IN	_	7	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	7	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	no	no	ADV	RB	Polarity=Neg	7	advmod	_	_
 5	se	él	PRON	SE	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pass	_	_
@@ -2463,8 +2463,8 @@
 # parallel_id = pud/n01033031
 # text = Sin embargo, un escáner ha mostrado que el tumor del pulmón derecho de Pugh está creciendo y ha tenido dejar las pruebas.
 # text_en = But a scan has shown the tumour in Ms Pugh's right lung is growing, and she has had to leave the trial.
-1	Sin	sin	ADP	IN	_	7	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	7	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	un	uno	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	escáner	escáner	NOUN	NN	Gender=Masc|Number=Sing	7	nsubj	_	_
@@ -2811,8 +2811,8 @@
 # parallel_id = pud/n01037020
 # text = Sin embargo, la clase media china no se suele quejar verbalmente sobre el aire tóxico de ciudades como Pekín, que ven día tras día un humo asfixiante.
 # text_en = But China's growing middle class has been unusually vocal in its complaints about toxic air in cities like Beijing, which can see day after day of lung-choking smog.
-1	Sin	sin	ADP	IN	_	11	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	11	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	clase	clase	NOUN	NN	Gender=Fem|Number=Sing	11	nsubj	_	_
@@ -4707,8 +4707,8 @@
 # parallel_id = pud/n01063048
 # text = Sin embargo, los retos, y las canciones que los recogen, añaden un sistema nervioso trazable y conectivo al borroso conjunto de vídeos desenfocados.
 # text_en = But challenges, and the songs that score them, add a connective, traceable nervous system to the writhing mass of grainy video loops.
-1	Sin	sin	ADP	IN	_	14	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	14	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	los	el	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	_	_
 5	retos	reto	NOUN	NN	Gender=Masc|Number=Plur	14	nsubj	_	SpaceAfter=No
@@ -7677,8 +7677,8 @@
 18	Brexit	Brexit	PROPN	NNP	Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
 19	,	,	PUNCT	,	PunctType=Comm	24	punct	_	_
 20	pero	pero	CCONJ	CC	_	24	cc	_	_
-21	sin	sin	ADP	IN	_	24	discourse	_	_
-22	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	21	fixed	_	_
+21	sin	sin	ADP	IN	_	22	case	_	_
+22	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	24	discourse	_	_
 23	han	haber	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	24	aux	_	_
 24	conseguido	conseguir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	4	conj	_	_
 25	continuar	continuar	VERB	VB	VerbForm=Inf	24	xcomp	_	_
@@ -7725,8 +7725,8 @@
 # parallel_id = pud/n01108015
 # text = Sin embargo, habrá límites a su capacidad de gasto, ya que el gobierno todavía tiene un déficit presupuestario sustancial.
 # text_en = There will be limits to his ability to spend, however, as the Government is still running a substantial budget deficit.
-1	Sin	sin	ADP	IN	_	4	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	4	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	habrá	haber	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
 5	límites	límite	NOUN	NN	Gender=Masc|Number=Plur	4	obj	_	_
@@ -12329,8 +12329,8 @@
 # parallel_id = pud/w01025085
 # text = Sin embargo, esto llevó al abandono de importantes piezas de artillería pesada, y la razón por la que el ferrocarril a Flensburgo nunca se utilizó para la evacuación continúa siendo un tema de debate histórico.
 # text_en = It resulted, however, in the abandonment of important pieces of heavy artillery, and it remains a matter of historical debate why the railway to Flensburg was never properly used for the evacuation.
-1	Sin	sin	ADP	IN	_	5	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	5	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	esto	esto	DET	DT	Gender=Masc|Number=Sing|PronType=Dem	5	nsubj	_	_
 5	llevó	llevar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -13735,8 +13735,8 @@
 # parallel_id = pud/w01041046
 # text = Sin embargo, en Tailandia, el crecimiento de las ciudades también ha resultado en un incremento masivo de problemas, como la obesidad.
 # text_en = However, in Thailand, urbanization has also resulted in massive increases in problems such as obesity.
-1	Sin	sin	ADP	IN	_	14	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	14	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	en	en	ADP	IN	_	5	case	_	_
 5	Tailandia	Tailandia	PROPN	NNP	Number=Sing	14	obl	_	SpaceAfter=No
@@ -17253,8 +17253,8 @@
 # parallel_id = pud/w01085005
 # text = Sin embargo, estaba muy orientado a pequeños puestos en el Oeste y no muy bien preparado para un conflicto en el extranjero.
 # text_en = However, it was too oriented to small posts in the West and not as well-prepared for an overseas conflict.
-1	Sin	sin	ADP	IN	_	6	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	6	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	estaba	estar	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	6	aux	_	_
 5	muy	muy	ADV	RB	_	6	advmod	_	_
@@ -17453,8 +17453,8 @@
 # parallel_id = pud/w01088099
 # text = Sin embargo, existen extensivos análisis estadísticos de datos demográficos y de la población que incluyen a mujeres, especialmente en edad fértil.
 # text_en = There has, however, been extensive statistical analysis of demographic and population data which includes women, especially in their childbearing roles.
-1	Sin	sin	ADP	IN	_	4	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	4	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	existen	existir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 5	extensivos	extensivo	ADJ	JJ	Gender=Masc|Number=Plur	6	amod	_	_
@@ -19172,8 +19172,8 @@
 # parallel_id = pud/w01113058
 # text = Sin embargo, su rival Prawobo Subianto también declaró la victoria, confundiendo a los ciudadanos indonesios.
 # text_en = However, his rival Prabowo Subianto also declared victory, leaving Indonesian citizens confused.
-1	Sin	sin	ADP	IN	_	9	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	9	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	su	su	PRON	DTP$	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	det	_	_
 5	rival	rival	NOUN	NN	Gender=Masc|Number=Sing	9	nsubj	_	_
@@ -19612,8 +19612,8 @@
 # parallel_id = pud/w01121052
 # text = Sin embargo, no hubo más reconocimiento público a su resistencia en el período de la guerra y trabajo humanitario hasta después del régimen comunista en Polonia.
 # text_en = However, there was no further public recognition of her wartime resistance and humanitarian work until after the end of communist rule in Poland.
-1	Sin	sin	ADP	IN	_	5	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	5	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	no	no	ADV	RB	Polarity=Neg	5	advmod	_	_
 5	hubo	haber	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -22769,8 +22769,8 @@
 # parallel_id = pud/n02044008
 # text = Sin embargo, para Kerber el final de temporada señala el fin de un año increíble.
 # text_en = For Kerber, the season finale nevertheless marks the end of an unbelievable year.
-1	Sin	sin	ADP	IN	_	10	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	10	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	para	para	ADP	IN	_	5	case	_	_
 5	Kerber	Kerber	PROPN	NNP	Number=Sing	10	obl	_	_
@@ -24934,8 +24934,8 @@
 1	Su	su	PRON	DTP$	Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	det	_	_
 2	gestión	gestión	NOUN	NN	Gender=Fem|Number=Sing	10	nsubj	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
-4	sin	sin	ADP	IN	_	10	discourse	_	_
-5	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	4	fixed	_	SpaceAfter=No
+4	sin	sin	ADP	IN	_	5	case	_	_
+5	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	10	discourse	_	SpaceAfter=No
 6	,	,	PUNCT	,	PunctType=Comm	4	punct	_	_
 7	no	no	ADV	RB	Polarity=Neg	10	advmod	_	_
 8	ha	haber	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	aux	_	_
@@ -28711,8 +28711,8 @@
 # parallel_id = pud/w05005087
 # text = Sin embargo, fueron interceptados y tuvieron que presentar batalla en Freeman, cerca del río Hudson.
 # text_en = However, they were intercepted and had to do battle in Freeman, close to the Hudson River.
-1	Sin	sin	ADP	IN	_	5	discourse	_	_
-2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+1	Sin	sin	ADP	IN	_	2	case	_	_
+2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	5	discourse	_	SpaceAfter=No
 3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 4	fueron	ser	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	5	aux:pass	_	_
 5	interceptados	interceptar	VERB	VBN	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
