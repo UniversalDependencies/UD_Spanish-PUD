@@ -5455,17 +5455,17 @@
 # parallel_id = pud/n01074030
 # text = Tienes que hacerlo frente, además, yo preferiría que alguien me confrontase a que se andara con rodeos.
 # text_en = You have to stand up to that and I would rather someone ran at me rather than round me.
-1	Tienes	ser	AUX	VBC	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	3	aux	_	_
-2	que	que	ADP	IN	_	1	fixed	_	_
+1	Tienes	tener	VERB	VBC	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	que	que	SCONJ	IN	_	3	mark	_	_
 3-4	hacerlo	_	_	_	_	_	_	_	_
-3	hacer	hacer	VERB	VB	VerbForm=Inf	0	root	_	_
+3	hacer	hacer	VERB	VB	VerbForm=Inf	1	xcomp	_	_
 4	lo	él	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	3	obj	_	_
 5	frente	frente	NOUN	NN	Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
 6	,	,	PUNCT	,	PunctType=Comm	10	punct	_	_
 7	además	además	ADV	RB	_	10	discourse	_	SpaceAfter=No
 8	,	,	PUNCT	,	PunctType=Comm	7	punct	_	_
 9	yo	yo	PRON	PRP	Case=Nom|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	_
-10	preferiría	preferir	VERB	VBC	Mood=Cnd|Number=Sing|Person=1|VerbForm=Fin	3	parataxis	_	_
+10	preferiría	preferir	VERB	VBC	Mood=Cnd|Number=Sing|Person=1|VerbForm=Fin	1	parataxis	_	_
 11	que	que	SCONJ	IN	_	14	mark	_	_
 12	alguien	alguien	NOUN	NN	Gender=Masc|Number=Sing	14	nsubj	_	_
 13	me	yo	PRON	PRP	Case=Acc,Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	14	obj	_	_
@@ -5476,7 +5476,7 @@
 18	andara	andar	VERB	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	xcomp	_	_
 19	con	con	ADP	IN	_	20	case	_	_
 20	rodeos	rodeo	NOUN	NN	Gender=Masc|Number=Plur	18	obl	_	SpaceAfter=No
-21	.	.	PUNCT	.	PunctType=Peri	3	punct	_	_
+21	.	.	PUNCT	.	PunctType=Peri	1	punct	_	_
 
 # newdoc id = n01075
 # sent_id = n01075028
