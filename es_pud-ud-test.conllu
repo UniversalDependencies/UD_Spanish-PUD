@@ -78,7 +78,7 @@
 # text_en = But in a break from his past rhetoric about curtailing immigration, the GOP nominee proclaimed that as president he would allow “tremendous numbers” of legal immigrants based on a “merit system.”
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	10	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	candidato	candidato	NOUN	NN	Gender=Masc|Number=Sing	10	nsubj	_	_
 6-7	del	_	_	_	_	_	_	_	_
@@ -1030,7 +1030,7 @@
 # text_en = But one travel expert warned in-flight internet was often unreliable and was unlikely to influence travellers' airline choices.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	8	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	un	uno	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	experto	experto	NOUN	NN	Gender=Masc|Number=Sing	8	nsubj	_	_
 6	en	en	ADP	IN	_	7	case	_	_
@@ -1206,7 +1206,7 @@
 # text_en = But some security experts raised questions about the need for the course and the intent behind it.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	8	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	algunos	alguno	DET	DT	Gender=Masc|Number=Plur|PronType=Ind	5	det	_	_
 5	expertos	experto	NOUN	NN	Gender=Masc|Number=Plur	8	nsubj	_	_
 6	en	en	ADP	IN	_	7	case	_	_
@@ -2328,7 +2328,7 @@
 # text_en = However there are many MLAs with deeply-held religious beliefs who oppose any new legislation.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	4	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	hay	haber	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 5	muchos	mucho	DET	DT	Gender=Masc|Number=Plur|NumType=Card|PronType=Ind	6	det	_	_
 6	miembros	miembro	NOUN	NN	Gender=Masc|Number=Plur	4	obj	_	_
@@ -2417,7 +2417,7 @@
 # text_en = However, they could not find this same pattern in tissues such as the bladder, which are not directly exposed.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	7	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	no	no	ADV	RB	Polarity=Neg	7	advmod	_	_
 5	se	él	PRON	SE	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pass	_	_
 6	pudo	poder	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	aux	_	_
@@ -2465,7 +2465,7 @@
 # text_en = But a scan has shown the tumour in Ms Pugh's right lung is growing, and she has had to leave the trial.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	7	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	un	uno	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	escáner	escáner	NOUN	NN	Gender=Masc|Number=Sing	7	nsubj	_	_
 6	ha	haber	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	aux	_	_
@@ -2813,7 +2813,7 @@
 # text_en = But China's growing middle class has been unusually vocal in its complaints about toxic air in cities like Beijing, which can see day after day of lung-choking smog.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	11	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	clase	clase	NOUN	NN	Gender=Fem|Number=Sing	11	nsubj	_	_
 6	media	medio	ADJ	JJ	Gender=Fem|Number=Sing	5	amod	_	_
@@ -4709,7 +4709,7 @@
 # text_en = But challenges, and the songs that score them, add a connective, traceable nervous system to the writhing mass of grainy video loops.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	14	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	los	el	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	_	_
 5	retos	reto	NOUN	NN	Gender=Masc|Number=Plur	14	nsubj	_	SpaceAfter=No
 6	,	,	PUNCT	,	PunctType=Comm	9	punct	_	_
@@ -7727,7 +7727,7 @@
 # text_en = There will be limits to his ability to spend, however, as the Government is still running a substantial budget deficit.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	4	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	habrá	haber	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
 5	límites	límite	NOUN	NN	Gender=Masc|Number=Plur	4	obj	_	_
 6	a	a	ADP	IN	_	8	case	_	_
@@ -12331,7 +12331,7 @@
 # text_en = It resulted, however, in the abandonment of important pieces of heavy artillery, and it remains a matter of historical debate why the railway to Flensburg was never properly used for the evacuation.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	5	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	esto	esto	DET	DT	Gender=Masc|Number=Sing|PronType=Dem	5	nsubj	_	_
 5	llevó	llevar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 6-7	al	_	_	_	_	_	_	_	_
@@ -13737,7 +13737,7 @@
 # text_en = However, in Thailand, urbanization has also resulted in massive increases in problems such as obesity.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	14	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	en	en	ADP	IN	_	5	case	_	_
 5	Tailandia	Tailandia	PROPN	NNP	Number=Sing	14	obl	_	SpaceAfter=No
 6	,	,	PUNCT	,	PunctType=Comm	5	punct	_	_
@@ -17255,7 +17255,7 @@
 # text_en = However, it was too oriented to small posts in the West and not as well-prepared for an overseas conflict.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	6	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	estaba	estar	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	6	aux	_	_
 5	muy	muy	ADV	RB	_	6	advmod	_	_
 6	orientado	orientar	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
@@ -17455,7 +17455,7 @@
 # text_en = There has, however, been extensive statistical analysis of demographic and population data which includes women, especially in their childbearing roles.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	4	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	existen	existir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 5	extensivos	extensivo	ADJ	JJ	Gender=Masc|Number=Plur	6	amod	_	_
 6	análisis	análisis	NOUN	NN	Gender=Masc|Number=Plur	4	nsubj	_	_
@@ -19174,7 +19174,7 @@
 # text_en = However, his rival Prabowo Subianto also declared victory, leaving Indonesian citizens confused.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	9	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	su	su	PRON	DTP$	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	det	_	_
 5	rival	rival	NOUN	NN	Gender=Masc|Number=Sing	9	nsubj	_	_
 6	Prawobo	Prawobo	PROPN	NNP	Gender=Masc|Number=Sing	5	appos	_	_
@@ -19614,7 +19614,7 @@
 # text_en = However, there was no further public recognition of her wartime resistance and humanitarian work until after the end of communist rule in Poland.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	5	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	no	no	ADV	RB	Polarity=Neg	5	advmod	_	_
 5	hubo	haber	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 6	más	más	ADV	RBR	Degree=Cmp	7	advmod	_	_
@@ -22771,7 +22771,7 @@
 # text_en = For Kerber, the season finale nevertheless marks the end of an unbelievable year.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	10	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	para	para	ADP	IN	_	5	case	_	_
 5	Kerber	Kerber	PROPN	NNP	Number=Sing	10	obl	_	_
 6	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
@@ -24936,7 +24936,7 @@
 3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	sin	sin	ADP	IN	_	5	case	_	_
 5	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	10	discourse	_	SpaceAfter=No
-6	,	,	PUNCT	,	PunctType=Comm	4	punct	_	_
+6	,	,	PUNCT	,	PunctType=Comm	5	punct	_	_
 7	no	no	ADV	RB	Polarity=Neg	10	advmod	_	_
 8	ha	haber	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	aux	_	_
 9	estado	estar	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	10	cop	_	_
@@ -28713,7 +28713,7 @@
 # text_en = However, they were intercepted and had to do battle in Freeman, close to the Hudson River.
 1	Sin	sin	ADP	IN	_	2	case	_	_
 2	embargo	embargo	NOUN	NN	Gender=Masc|Number=Sing	5	discourse	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	fueron	ser	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	5	aux:pass	_	_
 5	interceptados	interceptar	VERB	VBN	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
 6	y	y	CCONJ	CC	_	7	cc	_	_
