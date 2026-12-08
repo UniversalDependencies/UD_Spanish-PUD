@@ -16490,10 +16490,10 @@
 5	publicó	publicar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 6	en	en	ADP	IN	_	7	case	_	_
 7	1610	1610	NUM	CD	Gender=Masc|NumForm=Digit|NumType=Card	5	obl	_	SpaceAfter=No
-8	,	,	PUNCT	,	PunctType=Comm	9	punct	_	_
-9	además	además	ADV	RB	_	5	advmod	_	_
-10	de	de	ADP	IN	_	11	case	_	_
-11	incorporar	incorporar	VERB	VB	VerbForm=Inf	9	xcomp	_	_
+8	,	,	PUNCT	,	PunctType=Comm	11	punct	_	_
+9	además	además	ADV	RB	ExtPos=ADP	11	mark	_	_
+10	de	de	ADP	IN	_	9	fixed	_	_
+11	incorporar	incorporar	VERB	VB	VerbForm=Inf	5	advcl	_	_
 12	materiales	material	NOUN	NN	Gender=Masc|Number=Plur	11	obj	_	_
 13	tempranos	temprano	ADJ	JJ	Gender=Masc|Number=Plur	12	amod	_	SpaceAfter=No
 14	,	,	PUNCT	,	PunctType=Comm	15	punct	_	_
@@ -24819,12 +24819,12 @@
 15	un	uno	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
 16	evento	evento	NOUN	NN	Gender=Masc|Number=Sing	13	obl	_	_
 17	privado	privado	ADJ	JJ	Gender=Masc|Number=Sing|VerbForm=Part	16	amod	_	SpaceAfter=No
-18	,	,	PUNCT	,	PunctType=Comm	19	punct	_	_
-19	además	además	ADV	RB	_	13	advmod	_	_
-20	de	de	ADP	IN	_	23	case	_	_
+18	,	,	PUNCT	,	PunctType=Comm	23	punct	_	_
+19	además	además	ADV	RB	ExtPos=ADP	23	case	_	_
+20	de	de	ADP	IN	_	19	fixed	_	_
 21	a	a	ADP	IN	_	23	case	_	_
 22	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
-23	cumbre	cumbre	NOUN	NN	Gender=Fem|Number=Sing	19	obl	_	_
+23	cumbre	cumbre	NOUN	NN	Gender=Fem|Number=Sing	13	obl	_	_
 24	de	de	ADP	IN	_	25	case	_	_
 25	Mountain	Mountain	PROPN	NNP	Number=Sing	23	nmod	_	_
 26	View	View	PROPN	NNP	Number=Sing	25	flat:name	_	SpaceAfter=No
@@ -27993,13 +27993,13 @@
 # parallel_id = pud/w04007021
 # text = Además de no resolver el conflicto, la victoria francesa en la batalla de Marengo forzó a los austriacos a renunciar a Italia por segunda vez.
 # text_en = Although not a resolver of the conflict, the French victory at the Battle of Marengo forced the Austrians to give Italy up for the second time.
-1	Además	además	ADV	RB	_	16	advmod	_	_
-2	de	de	ADP	IN	_	4	case	_	_
+1	Además	además	ADV	RB	ExtPos=ADP	4	mark	_	_
+2	de	de	ADP	IN	_	1	fixed	_	_
 3	no	no	ADV	RB	Polarity=Neg	4	advmod	_	_
-4	resolver	resolver	VERB	VB	VerbForm=Inf	1	xcomp	_	_
+4	resolver	resolver	VERB	VB	VerbForm=Inf	16	advcl	_	_
 5	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	conflicto	conflicto	NOUN	NN	Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
-7	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+7	,	,	PUNCT	,	PunctType=Comm	4	punct	_	_
 8	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
 9	victoria	victoria	NOUN	NN	Gender=Fem|Number=Sing	16	nsubj	_	_
 10	francesa	francés	ADJ	JJ	Gender=Fem|Number=Sing	9	amod	_	Proper=True
