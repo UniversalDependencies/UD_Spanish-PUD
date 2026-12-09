@@ -317,9 +317,9 @@
 # parallel_id = pud/n01003013
 # text = A lo mejor el código de vestimenta era muy conservador.
 # text_en = Maybe the dress code was too stuffy.
-1	A	a	ADP	IN	ExtPos=ADV	10	advmod	_	_
-2	lo	él	PRON	DT	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	1	fixed	_	_
-3	mejor	mejor	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	_
+1	A	a	ADP	IN	_	3	case	_	_
+2	lo	él	PRON	DT	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	3	det	_	_
+3	mejor	mejor	NOUN	NN	Gender=Masc|Number=Sing	10	obl	_	_
 4	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	código	código	NOUN	NN	Gender=Masc|Number=Sing	10	nsubj	_	_
 6	de	de	ADP	IN	_	7	case	_	_
@@ -902,10 +902,10 @@
 11	(	(	PUNCT	(	PunctSide=Ini|PunctType=Brck	19	punct	_	SpaceAfter=No
 12	y	y	CCONJ	CC	_	19	cc	_	SpaceAfter=No
 13	,	,	PUNCT	,	PunctType=Comm	12	punct	_	_
-14	a	a	ADP	IN	ExtPos=ADV	19	advmod	_	_
-15	lo	él	PRON	DT	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	14	fixed	_	_
-16	mejor	mejor	NOUN	NN	Gender=Masc|Number=Sing	14	fixed	_	SpaceAfter=No
-17	,	,	PUNCT	,	PunctType=Comm	14	punct	_	_
+14	a	a	ADP	IN	_	16	case	_	_
+15	lo	él	PRON	DT	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	16	det	_	_
+16	mejor	mejor	NOUN	NN	Gender=Masc|Number=Sing	19	obl	_	SpaceAfter=No
+17	,	,	PUNCT	,	PunctType=Comm	16	punct	_	_
 18	con	con	ADP	IN	_	19	case	_	_
 19	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	conj	_	_
 20	de	de	ADP	IN	_	21	case	_	_
@@ -5802,9 +5802,9 @@
 6	,	,	PUNCT	,	PunctType=Comm	11	punct	_	_
 7	pero	pero	CCONJ	CC	_	11	cc	_	_
 8-9	al	_	_	_	_	_	_	_	_
-8	a	a	ADP	IN	ExtPos=ADV	11	advmod	_	_
-9	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	fixed	_	_
-10	final	final	NOUN	NN	Gender=Masc|Number=Sing	8	fixed	_	_
+8	a	a	ADP	IN	_	10	case	_	_
+9	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	final	final	NOUN	NN	Gender=Masc|Number=Sing	11	obl	_	_
 11	decidieron	decidir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	1	conj	_	_
 12	que	que	SCONJ	IN	_	13	mark	_	_
 13	preferían	preferir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	11	ccomp	_	_
@@ -10914,10 +10914,10 @@
 # text = Al final, sobre 512-511 a. C., el rey de los macedónios, Aminstas I aceptó la dominación de Arqueménida y su país se convirtió en un estado subordinado del Imperio persa.
 # text_en = Eventually, in about 512-511 BC, the Macedonian king Amyntas I accepted the Achaemenid domination and surrendered his country as a vassal state to the Achaemenid Persia.
 1-2	Al	_	_	_	_	_	_	_	_
-1	A	a	ADP	IN	ExtPos=ADV	18	advmod	_	_
-2	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	_	_
-3	final	final	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
-4	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+1	A	a	ADP	IN	_	3	case	_	_
+2	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	final	final	NOUN	NN	Gender=Masc|Number=Sing	18	obl	_	SpaceAfter=No
+4	,	,	PUNCT	,	PunctType=Comm	3	punct	_	_
 5	sobre	sobre	ADP	IN	_	6	case	_	_
 6	512-511	512-511	NUM	CD	Gender=Masc|NumForm=Digit|NumType=Card	18	obl	_	_
 7	a.	antes	ADV	RB	Abbr=Yes	6	advmod	_	_
