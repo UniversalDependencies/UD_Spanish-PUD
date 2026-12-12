@@ -26462,8 +26462,8 @@
 18	sus	su	PRON	DTP$	Gender=Fem|Number=Plur|Person=3|Poss=Yes|PronType=Prs	20	det	_	_
 19	dos	dos	NUM	CD	Gender=Fem|NumForm=Word|NumType=Card	20	nummod	_	_
 20	monarquías	monarquía	NOUN	NN	Gender=Fem|Number=Plur	16	obl	_	_
-21	por	por	ADP	IN	ExtPos=ADV	16	advmod	_	_
-22	igual	igual	ADJ	JJ	Number=Sing	21	fixed	_	SpaceAfter=No
+21	por	por	ADP	IN	ExtPos=ADV	22	case	_	_
+22	igual	igual	ADJ	JJ	Number=Sing	16	obl	_	SpaceAfter=No
 23	.	.	PUNCT	.	PunctType=Peri	12	punct	_	_
 
 # newdoc id = w02015
