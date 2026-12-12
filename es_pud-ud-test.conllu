@@ -1504,7 +1504,7 @@
 16-17	al	_	_	_	_	_	_	_	_
 16	a	a	ADP	INDT	ExtPos=CCONJ	21	cc	_	_
 17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	fixed	_	_
-18	igual	igual	NOUN	NN	Gender=Masc|Number=Sing	16	fixed	_	_
+18	igual	igual	ADJ	JJ	Number=Sing	16	fixed	_	_
 19	que	que	ADP	IN	_	16	fixed	_	_
 20	lo	él	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	21	obj	_	_
 21	hará	hacer	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	11	xcomp	_	_
@@ -4832,7 +4832,7 @@
 13	que	que	SCONJ	IN	_	16	mark	_	_
 14	"	"	PUNCT	``	PunctType=Quot	16	punct	_	SpaceAfter=No
 15	es	ser	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
-16	igual	igual	ADJ	JJ	Gender=Masc|Number=Sing	12	ccomp	_	_
+16	igual	igual	ADJ	JJ	Number=Sing	12	ccomp	_	_
 17	de	de	ADP	IN	_	18	case	_	_
 18	irracional	irracional	ADJ	JJ	Gender=Masc|Number=Sing	16	obl	_	_
 19	que	que	ADP	IN	_	20	case	_	_
@@ -11986,7 +11986,7 @@
 15-16	al	_	_	_	_	_	_	_	_
 15	a	a	ADP	INDT	ExtPos=CCONJ	19	cc	_	_
 16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	fixed	_	_
-17	igual	igual	NOUN	NN	Gender=Masc|Number=Sing	15	fixed	_	_
+17	igual	igual	ADJ	JJ	Number=Sing	15	fixed	_	_
 18	que	que	ADP	IN	_	15	fixed	_	_
 19	comida	comida	NOUN	NN	Gender=Fem|Number=Sing	3	conj	_	_
 20	(	(	PUNCT	(	PunctSide=Ini|PunctType=Brck	22	punct	_	SpaceAfter=No
@@ -23999,7 +23999,7 @@
 11	mas	mas	ADV	RBR	ExtPos=ADV	14	advmod	_	_
 12	o	o	CCONJ	CC	_	11	fixed	_	_
 13	menos	menos	ADV	RBR	Degree=Cmp	11	fixed	_	_
-14	igual	igual	ADJ	JJ	Gender=Masc|Number=Sing	0	root	_	_
+14	igual	igual	ADJ	JJ	Number=Sing	0	root	_	_
 15	a	a	ADP	IN	_	17	case	_	_
 16	45	45	NUM	CD	Gender=Masc|NumForm=Digit|NumType=Card	17	nummod	_	_
 17	minutos	minuto	NOUN	NN	Gender=Masc|Number=Plur	14	obl	_	SpaceAfter=No
@@ -24470,7 +24470,7 @@
 20	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
 21	cual	cual	PRON	REL	Gender=Fem|Number=Sing|PronType=Rel	23	nsubj	_	_
 22	es	ser	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	_
-23	igual	igual	ADJ	JJ	Gender=Fem|Number=Sing	18	acl:relcl	_	_
+23	igual	igual	ADJ	JJ	Number=Sing	18	acl:relcl	_	_
 24	a	a	ADP	IN	_	26	case	_	_
 25	1,365	1,365	NUM	CD	Gender=Masc|NumForm=Digit|NumType=Card	26	nummod	_	_
 26	euros	euro	NOUN	NN	Gender=Masc|Number=Plur	23	obl	_	_
@@ -26068,7 +26068,7 @@
 1-2	Al	_	_	_	_	_	_	_	_
 1	A	a	ADP	IN	ExtPos=CCONJ	6	cc	_	_
 2	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	_	_
-3	igual	igual	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	_
+3	igual	igual	ADJ	JJ	Number=Sing	1	fixed	_	_
 4	que	que	ADP	IN	_	1	fixed	_	_
 5	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
 6	mayoría	mayoría	NOUN	NN	Gender=Fem|Number=Sing	19	obl	_	_
@@ -26463,7 +26463,7 @@
 19	dos	dos	NUM	CD	Gender=Fem|NumForm=Word|NumType=Card	20	nummod	_	_
 20	monarquías	monarquía	NOUN	NN	Gender=Fem|Number=Plur	16	obl	_	_
 21	por	por	ADP	IN	ExtPos=ADV	16	advmod	_	_
-22	igual	igual	NOUN	NN	Gender=Masc|Number=Sing	21	fixed	_	SpaceAfter=No
+22	igual	igual	ADJ	JJ	Number=Sing	21	fixed	_	SpaceAfter=No
 23	.	.	PUNCT	.	PunctType=Peri	12	punct	_	_
 
 # newdoc id = w02015
