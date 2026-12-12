@@ -1071,7 +1071,7 @@
 # text = Puede que BA e IAG lo hayan descubierto y puedan ofrecer algo relativamente fiable.
 # text_en = "But it may be that BA and IAG have cracked it and can offer something vaguely reliable."
 1	Puede	poder	VERB	VBC	ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	advmod	_	_
-2	que	que	ADP	IN	_	1	fixed	_	_
+2	que	que	SCONJ	IN	_	1	fixed	_	_
 3	BA	BA	PROPN	NNP	Number=Sing	8	nsubj	_	_
 4	e	e	CCONJ	CC	_	5	cc	_	_
 5	IAG	IAG	PROPN	NNP	Number=Sing	3	conj	_	_
@@ -1139,7 +1139,7 @@
 15	en	en	ADP	IN	_	17	case	_	_
 16	un	uno	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
 17	aeropuerto	aeropuerto	NOUN	NN	Gender=Masc|Number=Sing	11	obl	_	_
-18	que	que	ADP	IN	_	21	case	_	_
+18	que	que	SCONJ	IN	_	21	case	_	_
 19	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
 20	poder	poder	AUX	VB	VerbForm=Inf	21	aux	_	_
 21	enviar	enviar	VERB	VB	VerbForm=Inf	9	xcomp	_	_
@@ -1505,7 +1505,7 @@
 16	a	a	ADP	INDT	ExtPos=CCONJ	21	cc	_	_
 17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	fixed	_	_
 18	igual	igual	ADJ	JJ	Number=Sing	16	fixed	_	_
-19	que	que	ADP	IN	_	16	fixed	_	_
+19	que	que	SCONJ	IN	_	16	fixed	_	_
 20	lo	él	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	21	obj	_	_
 21	hará	hacer	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	11	xcomp	_	_
 22	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
@@ -1702,7 +1702,7 @@
 23	ligeramente	ligeramente	ADV	RB	_	24	advmod	_	_
 24	más	más	ADV	RBR	Degree=Cmp	25	advmod	_	_
 25	elevado	elevado	ADJ	JJ	Gender=Masc|Number=Sing|VerbForm=Part	22	amod	_	_
-26	que	que	ADP	IN	_	27	case	_	_
+26	que	que	SCONJ	IN	_	27	case	_	_
 27	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	obl	_	_
 28	de	de	ADP	IN	_	30	case	_	_
 29	las	el	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	30	det	_	_
@@ -2588,7 +2588,7 @@
 20	tiene	tener	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	ccomp	_	_
 21	más	más	ADV	RBR	Degree=Cmp	22	advmod	_	_
 22	preguntas	pregunta	NOUN	NN	Gender=Fem|Number=Plur	20	obj	_	_
-23	que	que	ADP	IN	_	24	case	_	_
+23	que	que	SCONJ	IN	_	24	case	_	_
 24	respuestas	respuesta	NOUN	NN	Gender=Fem|Number=Plur	21	obl	_	_
 25	sobre	sobre	ADP	IN	_	24	case	_	_
 26	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
@@ -3505,7 +3505,7 @@
 7	son	ser	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 8	mucho	mucho	ADV	RB	_	9	advmod	_	_
 9	más	más	ADV	RBR	Degree=Cmp	7	advmod	_	_
-10	que	que	ADP	IN	_	11	case	_	_
+10	que	que	SCONJ	IN	_	11	case	_	_
 11	teléfonos	teléfono	NOUN	NN	Gender=Masc|Number=Plur	9	obl	_	SpaceAfter=No
 12	.	.	PUNCT	.	PunctType=Peri	7	punct	_	_
 
@@ -4457,7 +4457,7 @@
 1	Existen	existir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	más	más	ADV	RBR	Degree=Cmp	3	advmod	_	_
 3	diferencias	diferencia	NOUN	NN	Gender=Fem|Number=Plur	1	nsubj	_	_
-4	que	que	ADP	IN	_	5	case	_	_
+4	que	que	SCONJ	IN	_	5	case	_	_
 5	similitudes	similitud	NOUN	NN	Gender=Fem|Number=Plur	2	obl	_	_
 6	entre	entre	ADP	IN	_	7	case	_	_
 7	Sulla	Sulla	PROPN	NNP	Gender=Masc|Number=Sing	3	nmod	_	_
@@ -4535,7 +4535,7 @@
 2	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
 3	a	a	SCONJ	IN	_	4	case	_	_
 4	medida	medida	NOUN	NN	Gender=Fem|Number=Sing	16	advcl	_	_
-5	que	que	ADP	IN	_	6	mark	_	_
+5	que	que	SCONJ	IN	_	6	mark	_	_
 6	aumentaron	aumentar	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	4	acl	_	_
 7	las	el	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	8	det	_	_
 8	críticas	crítica	NOUN	NN	Gender=Fem|Number=Plur	6	nsubj	_	_
@@ -4589,7 +4589,7 @@
 # text_en = As the hysteria of the 2016 Presidential election intensifies, a more troubling threat than bullshit preoccupies Karel.
 1	A	a	SCONJ	IN	_	2	case	_	_
 2	medida	medida	NOUN	NN	Gender=Fem|Number=Sing	17	advcl	_	_
-3	que	que	ADP	IN	_	4	mark	_	_
+3	que	que	SCONJ	IN	_	4	mark	_	_
 4	aumenta	aumentar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl	_	_
 5	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
 6	histeria	histeria	NOUN	NN	Gender=Fem|Number=Sing	4	nsubj	_	_
@@ -4610,7 +4610,7 @@
 21	algo	algo	PRON	NN	Number=Sing|PronType=Ind	17	nsubj	_	_
 22	más	más	ADV	RBR	Degree=Cmp	23	advmod	_	_
 23	amenazador	amenazador	ADJ	JJ	Gender=Masc|Number=Sing	21	amod	_	_
-24	que	que	ADP	IN	_	26	case	_	_
+24	que	que	SCONJ	IN	_	26	case	_	_
 25	las	el	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	26	det	_	_
 26	tonterías	tontería	NOUN	NN	Gender=Fem|Number=Plur	22	obl	_	SpaceAfter=No
 27	.	.	PUNCT	.	PunctType=Peri	17	punct	_	_
@@ -4835,7 +4835,7 @@
 16	igual	igual	ADJ	JJ	Number=Sing	12	ccomp	_	_
 17	de	de	ADP	IN	_	18	case	_	_
 18	irracional	irracional	ADJ	JJ	Gender=Masc|Number=Sing	16	obl	_	_
-19	que	que	ADP	IN	_	20	case	_	_
+19	que	que	SCONJ	IN	_	20	case	_	_
 20	matar	matar	VERB	VB	VerbForm=Inf	16	xcomp	_	_
 21-22	al	_	_	_	_	_	_	_	_
 21	a	a	ADP	INDT	_	23	case	_	_
@@ -5177,7 +5177,7 @@
 10	,	,	PUNCT	,	PunctType=Comm	11	punct	_	_
 11	estoy	estar	VERB	VBC	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	parataxis	_	_
 12	más	más	ADV	RBR	Degree=Cmp	11	advmod	_	_
-13	que	que	ADP	IN	_	14	case	_	_
+13	que	que	SCONJ	IN	_	14	case	_	_
 14	enfadado	enfadado	ADJ	JJ	Gender=Masc|Number=Sing|VerbForm=Part	12	obl	_	SpaceAfter=No
 15	.	.	PUNCT	.	PunctType=Peri	3	punct	_	_
 
@@ -5338,7 +5338,7 @@
 25	nadie	nadie	NOUN	NN	Gender=Masc|Number=Sing	23	obl	_	_
 26	más	más	ADV	RBR	Degree=Cmp	27	advmod	_	_
 27	africano	africano	ADJ	JJ	Gender=Masc|Number=Sing	25	amod	_	Proper=True
-28	que	que	ADP	IN	_	29	case	_	_
+28	que	que	SCONJ	IN	_	29	case	_	_
 29	tú	tú	PRON	PRP	Case=Nom|Number=Sing|Person=2|PronType=Prs	26	obl	_	SpaceAfter=No
 30	"	"	PUNCT	''	PunctType=Quot	23	punct	_	SpaceAfter=No
 31	.	.	PUNCT	.	PunctType=Peri	10	punct	_	_
@@ -5654,7 +5654,7 @@
 # text = Claro que entiendo que la Alemania actual debe separarse del régimen Nazi.
 # text_en = Of course, I do understand that modern-day Germany must be separated from the Nazi regime.
 1	Claro	claro	ADV	RB	ExtPos=ADV	3	advmod	_	_
-2	que	que	ADP	IN	_	1	fixed	_	_
+2	que	que	SCONJ	IN	_	1	fixed	_	_
 3	entiendo	entender	VERB	VBC	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 4	que	que	SCONJ	IN	_	9	mark	_	_
 5	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
@@ -5691,7 +5691,7 @@
 13	va	ir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis	_	_
 14	tan	tan	ADV	RB	_	13	advmod	_	_
 15	discreta	discreto	ADJ	JJ	Gender=Fem|Number=Sing	13	xcomp	_	_
-16	que	que	ADP	IN	_	17	case	_	_
+16	que	que	SCONJ	IN	_	17	case	_	_
 17	creo	creer	VERB	VBC	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	14	xcomp	_	_
 18	que	que	SCONJ	IN	_	21	mark	_	_
 19	es	ser	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	cop	_	_
@@ -6453,7 +6453,7 @@
 15	encajen	encajar	VERB	VBC	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	SpaceAfter=No
 16	,	,	PUNCT	,	PunctType=Comm	19	punct	_	_
 17	ya	ya	ADV	RB	ExtPos=SCONJ	19	mark	_	_
-18	que	que	ADP	IN	_	17	fixed	_	_
+18	que	que	SCONJ	IN	_	17	fixed	_	_
 19	resulta	resultar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	advcl	_	_
 20	muy	muy	ADV	RB	_	19	advmod	_	_
 21	interesante	interesante	ADJ	JJ	Number=Sing	19	xcomp	_	_
@@ -7701,7 +7701,7 @@
 7	expandieron	expandir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No
 8	,	,	PUNCT	,	PunctType=Comm	13	punct	_	_
 9	ya	ya	ADV	RB	ExtPos=SCONJ	13	mark	_	_
-10	que	que	ADP	IN	_	9	fixed	_	_
+10	que	que	SCONJ	IN	_	9	fixed	_	_
 11	los	el	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	_	_
 12	consumidores	consumidor	NOUN	NN	Gender=Masc|Number=Plur	13	nsubj	_	_
 13	continuaron	continuar	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	7	advcl	_	_
@@ -7737,7 +7737,7 @@
 10	gasto	gasto	NOUN	NN	Gender=Masc|Number=Sing	8	nmod	_	SpaceAfter=No
 11	,	,	PUNCT	,	PunctType=Comm	17	punct	_	_
 12	ya	ya	ADV	RB	ExtPos=SCONJ	17	mark	_	_
-13	que	que	ADP	IN	_	12	fixed	_	_
+13	que	que	SCONJ	IN	_	12	fixed	_	_
 14	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
 15	gobierno	gobierno	NOUN	NN	Gender=Masc|Number=Sing	17	nsubj	_	_
 16	todavía	todavía	ADV	RB	_	17	advmod	_	_
@@ -8068,13 +8068,13 @@
 14	contendrán	contener	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	7	xcomp	_	_
 15	más	más	ADV	RBR	Degree=Cmp	14	advmod	_	_
 16	plástico	plástico	NOUN	NN	Gender=Masc|Number=Sing	14	xcomp	_	_
-17	que	que	ADP	IN	_	18	case	_	_
+17	que	que	SCONJ	IN	_	18	case	_	_
 18	pescado	pescado	NOUN	NN	Gender=Masc|Number=Sing	15	obl	_	SpaceAfter=No
 19	,	,	PUNCT	,	PunctType=Comm	26	punct	_	_
 20	a	a	SCONJ	IN	ExtPos=SCONJ	26	mark	_	_
 21	no	no	ADV	RB	Polarity=Neg	20	fixed	_	_
 22	ser	ser	VERB	VB	VerbForm=Inf	20	fixed	_	_
-23	que	que	ADP	IN	_	20	fixed	_	_
+23	que	que	SCONJ	IN	_	20	fixed	_	_
 24	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
 25	humanidad	humanidad	NOUN	NN	Gender=Fem|Number=Sing	26	nsubj	_	_
 26	adopte	adoptar	VERB	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	advcl	_	_
@@ -8430,7 +8430,7 @@
 4	cambiado	cambiar	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
 5	tan	tan	ADV	RB	_	6	advmod	_	_
 6	drásticamente	drásticamente	ADV	RB	_	4	advmod	_	_
-7	que	que	ADP	IN	_	10	case	_	_
+7	que	que	SCONJ	IN	_	10	case	_	_
 8	Hollywood	Hollywood	PROPN	NNP	Number=Sing	10	nsubj	_	_
 9	había	haber	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	aux	_	_
 10	alejado	alejar	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	5	xcomp	_	_
@@ -8684,7 +8684,7 @@
 15	,	,	PUNCT	,	PunctType=Comm	17	punct	_	_
 16	de	de	SCONJ	IN	_	17	case	_	_
 17	modo	modo	NOUN	NN	Gender=Masc|Number=Sing	3	advcl	_	_
-18	que	que	ADP	IN	_	20	mark	_	_
+18	que	que	SCONJ	IN	_	20	mark	_	_
 19	lo	él	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	20	obj	_	_
 20	enfoqué	enfocar	VERB	VBC	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	17	acl	_	_
 21	como	como	SCONJ	IN	_	23	case	_	_
@@ -8749,7 +8749,7 @@
 3	importe	importar	VERB	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
 4	,	,	PUNCT	,	PunctType=Comm	9	punct	_	_
 5	ya	ya	ADV	RB	ExtPos=SCONJ	9	mark	_	_
-6	que	que	ADP	IN	_	5	fixed	_	_
+6	que	que	SCONJ	IN	_	5	fixed	_	_
 7	no	no	ADV	RB	Polarity=Neg	9	advmod	_	_
 8	estaré	estar	AUX	VBC	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin	9	aux	_	_
 9	preocupado	preocupar	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	advcl	_	_
@@ -9666,7 +9666,7 @@
 # text_en = As one of Negan's (Jeffrey Dean Morgan) top guys, he's afforded certain freedoms.
 1	En	en	ADP	IN	ExtPos=ADP	4	case	_	_
 2	tanto	tanto	ADV	RB	PronType=Dem	1	fixed	_	_
-3	que	que	ADP	IN	_	1	fixed	_	_
+3	que	que	SCONJ	IN	_	1	fixed	_	_
 4	uno	uno	NOUN	NN	Gender=Masc|Number=Sing	19	obl	_	_
 5	de	de	ADP	IN	_	8	case	_	_
 6	los	el	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	8	det	_	_
@@ -9700,7 +9700,7 @@
 7	amigos	amigo	NOUN	NN	Gender=Masc|Number=Plur	3	nmod	_	SpaceAfter=No
 8	,	,	PUNCT	,	PunctType=Comm	19	punct	_	_
 9	así	así	ADV	RB	ExtPos=SCONJ	19	mark	_	_
-10	que	que	ADP	IN	_	9	fixed	_	_
+10	que	que	SCONJ	IN	_	9	fixed	_	_
 11-12	verlo	_	_	_	_	_	_	_	_
 11	ver	ver	VERB	VB	VerbForm=Inf	19	csubj	_	_
 12	lo	él	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	11	obj	_	_
@@ -9928,7 +9928,7 @@
 19	como	como	SCONJ	IN	_	20	case	_	_
 20	algo	algo	PRON	NN	Number=Sing|PronType=Ind	13	obl	_	_
 21	más	más	ADV	RBR	Degree=Cmp	20	advmod	_	_
-22	que	que	ADP	IN	_	24	case	_	_
+22	que	que	SCONJ	IN	_	24	case	_	_
 23	simples	simple	ADJ	JJ	Gender=Fem|Number=Plur	24	amod	_	_
 24	herramientas	herramienta	NOUN	NN	Gender=Fem|Number=Plur	21	obl	_	_
 25	de	de	ADP	IN	_	26	case	_	_
@@ -10301,7 +10301,7 @@
 # text_en = So it's wonderful to be able to rescue that and bring it to a new format and a new tradition for Mexicans.
 1	De	de	ADP	IN	_	2	case	_	_
 2	modo	modo	NOUN	NN	Gender=Masc|Number=Sing	0	root	_	_
-3	que	que	ADP	IN	_	5	mark	_	_
+3	que	que	SCONJ	IN	_	5	mark	_	_
 4	es	ser	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
 5	fantástico	fantástico	ADJ	JJ	Gender=Masc|Number=Sing	2	acl	_	_
 6	poder	poder	AUX	VB	VerbForm=Inf	7	aux	_	_
@@ -10403,7 +10403,7 @@
 4	gran	gran	ADJ	JJ	Number=Sing	5	amod	_	_
 5	momento	momento	NOUN	NN	Gender=Masc|Number=Sing	0	root	_	_
 6	para	para	SCONJ	IN	ExtPos=SCONJ	8	mark	_	_
-7	que	que	ADP	IN	_	6	fixed	_	_
+7	que	que	SCONJ	IN	_	6	fixed	_	_
 8	vaya	ir	VERB	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	advcl	_	_
 9	cualquiera	cualquiera	PRON	NN	Number=Sing|PronType=Ind	8	nsubj	_	_
 10	que	que	PRON	REL	Gender=Masc|Number=Sing|PronType=Rel	11	nsubj	_	_
@@ -11897,7 +11897,7 @@
 8	pero	pero	CCONJ	CC	_	10	cc	_	_
 9	menos	menos	ADV	RBR	Degree=Cmp	10	advmod	_	_
 10	extremo	extremo	ADJ	JJ	Gender=Masc|Number=Sing	6	conj	_	_
-11	que	que	ADP	IN	_	12	case	_	_
+11	que	que	SCONJ	IN	_	12	case	_	_
 12	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	obl	_	_
 13-14	del	_	_	_	_	_	_	_	_
 13	de	de	ADP	INDT	_	15	case	_	_
@@ -11987,7 +11987,7 @@
 15	a	a	ADP	INDT	ExtPos=CCONJ	19	cc	_	_
 16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	fixed	_	_
 17	igual	igual	ADJ	JJ	Number=Sing	15	fixed	_	_
-18	que	que	ADP	IN	_	15	fixed	_	_
+18	que	que	SCONJ	IN	_	15	fixed	_	_
 19	comida	comida	NOUN	NN	Gender=Fem|Number=Sing	3	conj	_	_
 20	(	(	PUNCT	(	PunctSide=Ini|PunctType=Brck	22	punct	_	SpaceAfter=No
 21	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
@@ -12505,7 +12505,7 @@
 3	es	ser	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
 4	tan	tan	ADV	RB	_	5	advmod	_	_
 5	seco	seco	ADJ	JJ	Gender=Masc|Number=Sing	0	root	_	_
-6	que	que	ADP	IN	_	13	case	_	_
+6	que	que	SCONJ	IN	_	13	case	_	_
 7	estas	este	DET	DT	Gender=Fem|Number=Plur|PronType=Dem	8	det	_	_
 8	llanuras	llanura	NOUN	NN	Gender=Fem|Number=Plur	13	nsubj:pass	_	_
 9	a	a	ADP	IN	ExtPos=ADV	13	advmod	_	_
@@ -13050,7 +13050,7 @@
 1	Tanto	tanto	ADV	RB	PronType=Dem	3	cc:preconj	_	_
 2	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
 3	investigación	investigación	NOUN	NN	Gender=Fem|Number=Sing	10	nsubj	_	_
-4	como	como	SCONJ	IN	_	6	cc	_	_
+4	como	como	SCONJ	IN	_	6	mark	_	_
 5	las	el	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	6	det	_	_
 6	expediciones	expedición	NOUN	NN	Gender=Fem|Number=Plur	3	conj	_	_
 7	a	a	ADP	IN	_	9	case	_	_
@@ -13400,7 +13400,7 @@
 5	populares	popular	ADJ	JJ	Gender=Fem|Number=Plur	0	root	_	_
 6	debido	deber	VERB	VBN	ExtPos=SCONJ|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	10	mark	_	_
 7	a	a	ADP	IN	_	6	fixed	_	_
-8	que	que	ADP	IN	_	6	fixed	_	_
+8	que	que	SCONJ	IN	_	6	fixed	_	_
 9	solían	soler	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	10	aux	_	_
 10-11	ubicarse	_	_	_	_	_	_	_	_
 10	ubicar	ubicar	VERB	VB	VerbForm=Inf	5	advcl	_	_
@@ -13544,7 +13544,7 @@
 9	río	río	NOUN	NN	Gender=Masc|Number=Sing	6	nmod	_	_
 10	empeoraba	empeorar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
 11	hasta	hasta	SCONJ	IN	ExtPos=SCONJ	18	mark	_	_
-12	que	que	ADP	IN	_	11	fixed	_	_
+12	que	que	SCONJ	IN	_	11	fixed	_	_
 13	en	en	ADP	IN	_	16	case	_	_
 14	su	su	PRON	DTP$	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	16	det	_	_
 15	peor	peor	ADJ	JJR	Degree=Cmp|Gender=Masc|Number=Sing	16	amod	_	_
@@ -13552,7 +13552,7 @@
 17	no	no	ADV	RB	Polarity=Neg	18	advmod	_	_
 18	era	ser	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	10	ccomp	_	_
 19	más	más	ADV	RBR	Degree=Cmp	18	advmod	_	_
-20	que	que	ADP	IN	_	22	case	_	_
+20	que	que	SCONJ	IN	_	22	case	_	_
 21	una	uno	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
 22	alcantarilla	alcantarilla	NOUN	NN	Gender=Fem|Number=Sing	19	obl	_	_
 23	y	y	CCONJ	CC	_	25	cc	_	_
@@ -13634,7 +13634,7 @@
 11	un	uno	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
 12	desierto	desierto	NOUN	NN	Gender=Masc|Number=Sing	9	nmod	_	_
 13	más	más	ADV	RBR	Degree=Cmp	9	advmod	_	_
-14	que	que	ADP	IN	_	17	case	_	_
+14	que	que	SCONJ	IN	_	17	case	_	_
 15	en	en	ADP	IN	_	17	case	_	_
 16	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
 17	mismo	mismo	NOUN	NN	Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
@@ -14540,7 +14540,7 @@
 6	,	,	PUNCT	,	PunctType=Comm	8	punct	_	_
 7	tanto	tanto	ADV	RB	PronType=Dem	8	cc:preconj	_	_
 8	Mongolia	Mongolia	PROPN	NNP	Number=Sing	5	appos	_	_
-9	como	como	SCONJ	IN	_	10	cc	_	_
+9	como	como	SCONJ	IN	_	10	mark	_	_
 10	China	China	PROPN	NNP	Number=Sing	8	conj	_	_
 11	habían	haber	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	13	aux	_	_
 12	sido	ser	AUX	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	13	aux:pass	_	_
@@ -14798,7 +14798,7 @@
 # text = Dado que Herodes estaba en ese tiempo en Jerusalén, Pilatos decidió enviar a Jesús con Herodes para tratarlo.
 # text_en = Given that Herod was in Jerusalem at that time, Pilate decided to send Jesus to Herod to be tried.
 1	Dado	dar	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	12	advcl	_	_
-2	que	que	ADP	IN	_	4	mark	_	_
+2	que	que	SCONJ	IN	_	4	mark	_	_
 3	Herodes	Herodes	PROPN	NNP	Gender=Masc|Number=Sing	4	nsubj	_	_
 4	estaba	estar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	1	ccomp	_	_
 5	en	en	ADP	IN	_	7	case	_	_
@@ -15194,7 +15194,7 @@
 7	corte	corte	NOUN	NN	Gender=Fem|Number=Sing	2	obl	_	_
 8	una	uno	DET	DT	Definite=Ind|ExtPos=SCONJ|Gender=Fem|Number=Sing|PronType=Art	12	mark	_	_
 9	vez	vez	NOUN	NN	Gender=Fem|Number=Sing	8	fixed	_	_
-10	que	que	ADP	IN	_	8	fixed	_	_
+10	que	que	SCONJ	IN	_	8	fixed	_	_
 11	fue	ser	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	12	aux:pass	_	_
 12	enviado	enviar	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	2	advcl	_	_
 13	como	como	SCONJ	IN	_	14	case	_	_
@@ -15342,7 +15342,7 @@
 26	que	que	PRON	REL	Gender=Masc|Number=Sing|PronType=Rel	28	obj	_	_
 27	él	él	PRON	PRP	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	28	nsubj	_	_
 28	decía	decir	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	22	csubj	_	_
-29	que	que	ADP	IN	_	31	case	_	_
+29	que	que	SCONJ	IN	_	31	case	_	_
 30	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	31	det	_	_
 31	legislación	legislación	NOUN	NN	Gender=Fem|Number=Sing	23	obl	_	_
 32	en	en	ADP	IN	_	33	case	_	_
@@ -15488,7 +15488,7 @@
 11	pero	pero	CCONJ	CC	_	16	cc	_	_
 12	ellos	él	PRON	PRP	Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs	16	nsubj	_	_
 13	puede	poder	VERB	VBC	ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	advmod	_	_
-14	que	que	ADP	IN	_	13	fixed	_	_
+14	que	que	SCONJ	IN	_	13	fixed	_	_
 15	hayan	haber	AUX	VBC	Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	16	aux	_	_
 16	constituido	constituir	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	9	conj	_	_
 17	un	uno	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
@@ -15759,7 +15759,7 @@
 19	ambas	ambos	NOUN	NN	Gender=Fem|Number=Plur	17	nmod	_	SpaceAfter=No
 20	,	,	PUNCT	,	PunctType=Comm	25	punct	_	_
 21	ya	ya	ADV	RB	ExtPos=SCONJ	25	mark	_	_
-22	que	que	ADP	IN	_	21	fixed	_	_
+22	que	que	SCONJ	IN	_	21	fixed	_	_
 23	estas	este	DET	DT	Gender=Fem|Number=Plur|PronType=Dem	25	nsubj:pass	_	_
 24	se	él	PRON	SE	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	25	expl:pass	_	_
 25	calculan	calcular	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	_
@@ -16016,7 +16016,7 @@
 24	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
 25	persecución	persecución	NOUN	NN	Gender=Fem|Number=Sing	23	obj	_	_
 26	hasta	hasta	SCONJ	IN	ExtPos=SCONJ	29	mark	_	_
-27	que	que	ADP	IN	_	26	fixed	_	_
+27	que	que	SCONJ	IN	_	26	fixed	_	_
 28	hubiera	ser	AUX	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	29	aux	_	_
 29	regresado	regresar	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	23	advcl	_	_
 30	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
@@ -16351,7 +16351,7 @@
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
 14	lago	lago	NOUN	NN	Gender=Masc|Number=Sing	11	nmod	_	_
 15	Rudyard	Rudyard	PROPN	NNP	Gender=Masc|Number=Sing	14	appos	_	_
-16	que	que	ADP	IN	_	24	case	_	_
+16	que	que	SCONJ	IN	_	24	case	_	_
 17	cuando	cuando	ADV	WRB	PronType=Rel	21	advmod	_	_
 18	su	su	PRON	DTP$	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	20	det	_	_
 19	primer	primero	ADJ	JJ	Gender=Masc|Number=Sing|NumType=Ord	20	amod	_	_
@@ -16599,7 +16599,7 @@
 41	%	%	SYM	SYM	_	43	advmod	_	_
 42	más	más	ADV	RBR	Degree=Cmp	43	advmod	_	_
 43	alta	alto	ADJ	JJ	Gender=Fem|Number=Sing	36	amod	_	_
-44	que	que	ADP	IN	_	46	case	_	_
+44	que	que	SCONJ	IN	_	46	case	_	_
 45	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	46	det	_	_
 46	media	media	NOUN	NN	Gender=Fem|Number=Sing	43	obl	_	_
 47-48	del	_	_	_	_	_	_	_	_
@@ -17197,7 +17197,7 @@
 7	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
 8	mismo	mismo	ADJ	JJ	Gender=Masc|Number=Sing	9	amod	_	_
 9	periodo	periodo	NOUN	NN	Gender=Masc|Number=Sing	5	obl	_	_
-10	que	que	ADP	IN	_	11	case	_	_
+10	que	que	SCONJ	IN	_	11	case	_	_
 11	Sukothai	Sukothai	PROPN	NNP	Number=Sing	9	nmod	_	SpaceAfter=No
 12	.	.	PUNCT	.	PunctType=Peri	5	punct	_	_
 
@@ -17225,7 +17225,7 @@
 18	crecimiento	crecimiento	NOUN	NN	Gender=Masc|Number=Sing	15	nmod	_	_
 19	económico	económico	ADJ	JJ	Gender=Masc|Number=Sing	18	amod	_	_
 20	dado	dar	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	12	advcl	_	_
-21	que	que	ADP	IN	_	23	mark	_	_
+21	que	que	SCONJ	IN	_	23	mark	_	_
 22	se	él	PRON	SE	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	23	expl:pass	_	_
 23	establecieron	establecer	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	20	ccomp	_	_
 24	rutas	ruta	NOUN	NN	Gender=Fem|Number=Plur	23	nsubj:pass	_	_
@@ -17428,7 +17428,7 @@
 14	historia	historia	NOUN	NN	Gender=Fem|Number=Sing	11	conj	_	SpaceAfter=No
 15	,	,	PUNCT	,	PunctType=Comm	19	punct	_	_
 16	ya	ya	ADV	RB	ExtPos=SCONJ	19	mark	_	_
-17	que	que	ADP	IN	_	16	fixed	_	_
+17	que	que	SCONJ	IN	_	16	fixed	_	_
 18	se	él	PRON	SE	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	19	expl:pass	_	_
 19	pensaba	pensar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	advcl	_	_
 20	que	que	SCONJ	IN	_	23	mark	_	_
@@ -17541,7 +17541,7 @@
 # text_en = As Greece sent out colonies west towards Sicily and Italy (Pithekoussae, Cumae), the influence of their new alphabet extended further.
 1	A	a	SCONJ	IN	_	2	case	_	_
 2	medida	medida	NOUN	NN	Gender=Fem|Number=Sing	27	advcl	_	_
-3	que	que	ADP	IN	_	5	mark	_	_
+3	que	que	SCONJ	IN	_	5	mark	_	_
 4	Grecia	Grecia	PROPN	NNP	Number=Sing	5	nsubj	_	_
 5	instauraba	instaurar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	2	acl	_	_
 6	colonias	colonia	NOUN	NN	Gender=Fem|Number=Plur	5	obj	_	_
@@ -17930,7 +17930,7 @@
 25	cuando	cuando	ADV	WRB	PronType=Rel	27	advmod	_	_
 26	estaban	estar	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	27	cop	_	_
 27	vivos	vivo	ADJ	JJ	Gender=Masc|Number=Plur	17	advcl	_	_
-28	como	como	SCONJ	IN	_	30	cc	_	_
+28	como	como	SCONJ	IN	_	30	mark	_	_
 29	de	de	ADP	IN	_	30	case	_	_
 30	manera	manera	NOUN	NN	Gender=Fem|Number=Sing	27	conj	_	_
 31	póstuma	póstumo	ADJ	JJ	Gender=Fem|Number=Sing	30	amod	_	SpaceAfter=No
@@ -18002,7 +18002,7 @@
 19	nivel	nivel	NOUN	NN	Gender=Masc|Number=Sing	14	obl	_	_
 20	de	de	ADP	IN	_	21	case	_	_
 21	población	población	NOUN	NN	Gender=Fem|Number=Sing	19	nmod	_	_
-22	como	como	SCONJ	IN	_	23	cc	_	_
+22	como	como	SCONJ	IN	_	23	mark	_	_
 23	económico	económico	ADJ	JJ	Gender=Masc|Number=Sing	19	conj	_	SpaceAfter=No
 24	.	.	PUNCT	.	PunctType=Peri	14	punct	_	_
 
@@ -18154,7 +18154,7 @@
 5	tanto	tanto	ADV	RB	PronType=Dem	7	cc:preconj	_	_
 6	los	el	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	_	_
 7	varones	varón	NOUN	NN	Gender=Masc|Number=Plur	12	nsubj	_	_
-8	como	como	SCONJ	IN	_	10	cc	_	_
+8	como	como	SCONJ	IN	_	10	mark	_	_
 9	las	el	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	10	det	_	_
 10	mujeres	mujer	NOUN	NN	Gender=Fem|Number=Plur	7	conj	_	_
 11	son	ser	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
@@ -18458,7 +18458,7 @@
 4	dado	dar	VERB	VBN	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
 5	instrucciones	instrucción	NOUN	NN	Gender=Fem|Number=Plur	4	obj	_	_
 6	para	para	ADP	IN	ExtPos=ADP	9	case	_	_
-7	que	que	ADP	IN	_	6	fixed	_	_
+7	que	que	SCONJ	IN	_	6	fixed	_	_
 8	no	no	ADV	RB	Polarity=Neg	9	advmod	_	_
 9	hubiese	haber	VERB	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	advcl	_	_
 10	excesivas	excesivo	ADJ	JJ	Gender=Fem|Number=Plur	11	amod	_	_
@@ -18697,7 +18697,7 @@
 1	Fue	ser	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	cop	_	_
 2	tan	tan	ADV	RB	_	3	advmod	_	_
 3	exitoso	exitoso	ADJ	JJ	Gender=Masc|Number=Sing	0	root	_	_
-4	que	que	ADP	IN	_	8	mark	_	_
+4	que	que	SCONJ	IN	_	8	mark	_	_
 5	las	el	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	6	det	_	_
 6	fuerzas	fuerza	NOUN	NN	Gender=Fem|Number=Plur	8	nsubj	_	_
 7	armadas	armado	ADJ	JJ	Gender=Fem|Number=Plur|VerbForm=Part	6	amod	_	_
@@ -20430,7 +20430,7 @@
 16	pacífico	pacífico	ADJ	JJ	Gender=Masc|Number=Sing	14	amod	_	SpaceAfter=No
 17	"	"	PUNCT	''	PunctType=Quot	16	punct	_	_
 18	ya	ya	ADV	RB	ExtPos=SCONJ	20	mark	_	_
-19	que	que	ADP	IN	_	18	fixed	_	_
+19	que	que	SCONJ	IN	_	18	fixed	_	_
 20	carecían	carecer	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	14	advcl	_	_
 21	de	de	ADP	IN	_	22	case	_	_
 22	defensas	defensa	NOUN	NN	Gender=Fem|Number=Plur	20	obl	_	SpaceAfter=No
@@ -20936,7 +20936,7 @@
 26	tanto	tanto	ADV	RB	PronType=Dem	28	cc:preconj	_	_
 27	a	a	ADP	IN	_	28	case	_	_
 28	Alemania	Alemania	PROPN	NNP	Number=Sing	23	obl	_	_
-29	como	como	SCONJ	IN	_	30	cc	_	_
+29	como	como	SCONJ	IN	_	30	mark	_	_
 30	Austria	Austria	PROPN	NNP	Number=Sing	28	conj	_	SpaceAfter=No
 31	.	.	PUNCT	.	PunctType=Peri	23	punct	_	_
 
@@ -21568,7 +21568,7 @@
 8	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
 9	vida	vida	NOUN	NN	Gender=Fem|Number=Sing	7	obj	_	_
 10	para	para	SCONJ	IN	ExtPos=SCONJ	13	mark	_	_
-11	que	que	ADP	IN	_	10	fixed	_	_
+11	que	que	SCONJ	IN	_	10	fixed	_	_
 12	quizás	quizás	ADV	RB	_	13	advmod	_	_
 13	cumpliera	cumplir	VERB	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	advcl	_	_
 14	un	uno	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
@@ -22200,7 +22200,7 @@
 # text_en = Because series 1 is no longer the old one, many users can save 100 euros.
 1	Debido	deber	VERB	VBN	ExtPos=SCONJ|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	11	mark	_	_
 2	a	a	ADP	IN	_	1	fixed	_	_
-3	que	que	ADP	IN	_	1	fixed	_	_
+3	que	que	SCONJ	IN	_	1	fixed	_	_
 4	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	serie	serie	NOUN	NN	Gender=Fem|Number=Sing	11	nsubj	_	_
 6	1	1	NUM	CD	Gender=Masc|NumForm=Digit|NumType=Card	5	appos	_	_
@@ -22279,7 +22279,7 @@
 10	,	,	PUNCT	,	PunctType=Comm	9	punct	_	_
 11	si	si	SCONJ	IN	_	15	mark	_	_
 12	es	ser	VERB	VBC	ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	advmod	_	_
-13	que	que	ADP	IN	_	12	fixed	_	_
+13	que	que	SCONJ	IN	_	12	fixed	_	_
 14	lo	él	PRON	PRP	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	15	obj	_	_
 15	hacen	hacer	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	advcl	_	SpaceAfter=No
 16	,	,	PUNCT	,	PunctType=Comm	15	punct	_	_
@@ -22991,7 +22991,7 @@
 35	,	,	PUNCT	,	PunctType=Comm	37	punct	_	_
 36	de	de	SCONJ	IN	_	37	case	_	_
 37	modo	modo	NOUN	NN	Gender=Masc|Number=Sing	26	advcl	_	_
-38	que	que	ADP	IN	_	40	mark	_	_
+38	que	que	SCONJ	IN	_	40	mark	_	_
 39	se	él	PRON	SE	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	40	compound:prt	_	_
 40	hundiese	hundir	VERB	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	37	acl	_	SpaceAfter=No
 41	.	.	PUNCT	.	PunctType=Peri	12	punct	_	_
@@ -23404,7 +23404,7 @@
 6	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
 7	gobierno	gobierno	NOUN	NN	Gender=Masc|Number=Sing	13	nsubj	_	_
 8	federal	federal	ADJ	JJ	Gender=Masc|Number=Sing	7	amod	_	_
-9	como	como	SCONJ	IN	_	11	cc	_	_
+9	como	como	SCONJ	IN	_	11	mark	_	_
 10	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
 11	estatal	estatal	NOUN	NN	Gender=Masc|Number=Sing	7	conj	_	_
 12	hayan	haber	AUX	VBC	Mood=Sub|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	13	aux	_	_
@@ -23970,7 +23970,7 @@
 17	trabajadas	trabajar	VERB	VBN	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	15	acl	_	SpaceAfter=No
 18	,	,	PUNCT	,	PunctType=Comm	22	punct	_	_
 19	sin	sin	SCONJ	IN	ExtPos=SCONJ	22	mark	_	_
-20	que	que	ADP	IN	_	19	fixed	_	_
+20	que	que	SCONJ	IN	_	19	fixed	_	_
 21	sea	ser	AUX	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	_
 22	capaz	capaz	ADJ	JJ	Gender=Masc|Number=Sing	4	advcl	_	_
 23	de	de	ADP	IN	_	24	case	_	_
@@ -24212,7 +24212,7 @@
 10	red	red	NOUN	NN	Gender=Fem|Number=Sing	8	nmod	_	_
 11	de	de	ADP	IN	_	12	case	_	_
 12	metro	metro	NOUN	NN	Gender=Masc|Number=Sing	10	nmod	_	_
-13	que	que	ADP	IN	_	14	case	_	_
+13	que	que	SCONJ	IN	_	14	case	_	_
 14	Madrid	Madrid	PROPN	NNP	Number=Sing	7	obl	_	SpaceAfter=No
 15	.	.	PUNCT	.	PunctType=Peri	2	punct	_	_
 
@@ -24757,7 +24757,7 @@
 9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
 10	mando	mando	NOUN	NN	Gender=Masc|Number=Sing	7	obl	_	_
 11	más	más	ADV	RBR	Degree=Cmp	7	advmod	_	_
-12	que	que	ADP	IN	_	13	case	_	_
+12	que	que	SCONJ	IN	_	13	case	_	_
 13	nunca	nunca	ADV	RB	_	11	advcl	_	_
 14	en	en	ADP	IN	_	16	case	_	_
 15	Wall	Wall	PROPN	NNP	Foreign=Yes|Number=Sing	16	compound	_	Lang=en
@@ -24765,7 +24765,7 @@
 17	,	,	PUNCT	,	PunctType=Comm	23	punct	_	_
 18	incluso	incluso	ADV	RB	_	23	advmod	_	_
 19	más	más	ADV	RBR	Degree=Cmp	23	advmod	_	_
-20	que	que	ADP	IN	_	19	fixed	_	_
+20	que	que	SCONJ	IN	_	19	fixed	_	_
 21	en	en	ADP	IN	_	23	case	_	_
 22	Silicon	silicon	NOUN	NN	Foreign=Yes|Number=Sing	23	compound	_	Lang=en|Proper=True
 23	Valley	valley	NOUN	NN	Foreign=Yes|Number=Sing	7	conj	_	Lang=en|Proper=True|SpaceAfter=No
@@ -25925,7 +25925,7 @@
 1	Tanto	tanto	ADV	RB	PronType=Dem	3	cc:preconj	_	_
 2	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
 3	momento	momento	NOUN	NN	Gender=Masc|Number=Sing	13	nsubj:pass	_	_
-4	como	como	SCONJ	IN	_	6	cc	_	_
+4	como	como	SCONJ	IN	_	6	mark	_	_
 5	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
 6	secuencia	secuencia	NOUN	NN	Gender=Fem|Number=Sing	3	conj	_	_
 7	de	de	ADP	IN	_	8	case	_	_
@@ -26069,7 +26069,7 @@
 1	A	a	ADP	IN	ExtPos=CCONJ	6	cc	_	_
 2	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	_	_
 3	igual	igual	ADJ	JJ	Number=Sing	1	fixed	_	_
-4	que	que	ADP	IN	_	1	fixed	_	_
+4	que	que	SCONJ	IN	_	1	fixed	_	_
 5	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
 6	mayoría	mayoría	NOUN	NN	Gender=Fem|Number=Sing	19	obl	_	_
 7	de	de	ADP	IN	_	9	case	_	_
@@ -26324,7 +26324,7 @@
 7	Gran	gran	ADJ	JJ	Number=Sing	8	amod	_	Proper=True
 8	Bretaña	Bretaña	PROPN	NNP	Number=Sing	4	obl	_	_
 9	antes	antes	ADV	RB	_	4	advmod	_	_
-10	que	que	ADP	IN	_	14	case	_	_
+10	que	que	SCONJ	IN	_	14	case	_	_
 11	en	en	ADP	IN	_	12	case	_	_
 12	cualquier	cualquiera	DET	PDT	Number=Sing|PronType=Ind	14	det	_	_
 13	otro	otro	DET	DT	Gender=Masc|Number=Sing|PronType=Ind	14	det	_	_
@@ -27226,7 +27226,7 @@
 7	se	él	PRON	SE	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	8	compound:prt	_	_
 8	expandieron	expandir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 9	hasta	hasta	SCONJ	IN	ExtPos=SCONJ	15	mark	_	_
-10	que	que	ADP	IN	_	9	fixed	_	_
+10	que	que	SCONJ	IN	_	9	fixed	_	_
 11	barcos	barco	NOUN	NN	Gender=Masc|Number=Plur	15	nsubj:pass	_	_
 12	suficientemente	suficientemente	ADV	RB	_	13	advmod	_	_
 13	grandes	grande	ADJ	JJ	Gender=Masc|Number=Plur	11	amod	_	_
@@ -28246,7 +28246,7 @@
 7	tanto	tanto	ADV	RB	PronType=Dem	9	cc:preconj	_	_
 8	de	de	ADP	IN	_	9	case	_	_
 9	Morricone	Morricone	PROPN	NNP	Gender=Masc|Number=Sing	5	nmod	_	_
-10	como	como	SCONJ	IN	_	11	cc	_	_
+10	como	como	SCONJ	IN	_	11	mark	_	_
 11	Metti	Metti	PROPN	NNP	Gender=Masc|Number=Sing	9	conj	_	SpaceAfter=No
 12	,	,	PUNCT	,	PunctType=Comm	13	punct	_	_
 13	juntos	junto	ADJ	JJ	Gender=Masc|Number=Plur	9	amod	_	_
