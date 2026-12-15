@@ -1155,8 +1155,8 @@
 # parallel_id = pud/n01018024
 # text = A veces es como un superpoder.
 # text_en = It's like a super power sometimes.
-1	A	a	ADP	IN	ExtPos=ADV	3	advmod	_	_
-2	veces	vez	NOUN	NN	Gender=Fem|Number=Plur	1	fixed	_	_
+1	A	a	ADP	IN	_	2	case	_	_
+2	veces	vez	NOUN	NN	Gender=Fem|Number=Plur	3	obl	_	_
 3	es	ser	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 4	como	como	SCONJ	IN	_	6	case	_	_
 5	un	uno	DET	DT	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
@@ -12508,8 +12508,8 @@
 6	que	que	SCONJ	IN	_	13	case	_	_
 7	estas	este	DET	DT	Gender=Fem|Number=Plur|PronType=Dem	8	det	_	_
 8	llanuras	llanura	NOUN	NN	Gender=Fem|Number=Plur	13	nsubj:pass	_	_
-9	a	a	ADP	IN	ExtPos=ADV	13	advmod	_	_
-10	veces	vez	NOUN	NN	Gender=Fem|Number=Plur	9	fixed	_	_
+9	a	a	ADP	IN	_	10	case	_	_
+10	veces	vez	NOUN	NN	Gender=Fem|Number=Plur	13	obl	_	_
 11	se	él	PRON	SE	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	13	compound:prt	_	_
 12	consideran	ser	AUX	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
 13	parte	parte	NOUN	NN	Gender=Fem|Number=Sing	4	xcomp	_	_
@@ -12932,8 +12932,8 @@
 7	llama	llamar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 8	vulcanología	vulcanología	NOUN	NN	Gender=Fem|Number=Sing	7	xcomp	_	SpaceAfter=No
 9	,	,	PUNCT	,	PunctType=Comm	12	punct	_	_
-10	a	a	ADP	IN	ExtPos=ADV	12	advmod	_	_
-11	veces	vez	NOUN	NN	Gender=Fem|Number=Plur	10	fixed	_	_
+10	a	a	ADP	IN	_	11	case	_	_
+11	veces	vez	NOUN	NN	Gender=Fem|Number=Plur	12	obl	_	_
 12	escrito	escribir	VERB	VBN	Gender=Masc|Number=Sing|VerbForm=Part	8	acl	_	_
 13	volcanología	volcanología	NOUN	NN	Gender=Fem|Number=Sing	12	xcomp	_	SpaceAfter=No
 14	.	.	PUNCT	.	PunctType=Peri	7	punct	_	_
@@ -18827,8 +18827,8 @@
 2	películas	película	NOUN	NN	Gender=Fem|Number=Plur	7	nsubj	_	_
 3	de	de	ADP	IN	_	4	case	_	_
 4	Hitchcock	Hitchcock	PROPN	NNP	Gender=Masc|Number=Sing	2	nmod	_	_
-5	a	a	ADP	IN	ExtPos=ADV	7	advmod	_	_
-6	veces	vez	NOUN	NN	Gender=Fem|Number=Plur	5	fixed	_	_
+5	a	a	ADP	IN	_	6	case	_	_
+6	veces	vez	NOUN	NN	Gender=Fem|Number=Plur	7	obl	_	_
 7	presentan	presentar	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 8	personajes	personaje	NOUN	NN	Gender=Masc|Number=Plur	7	obj	_	_
 9	que	que	PRON	REL	Gender=Masc|Number=Plur|PronType=Rel	10	nsubj	_	_
