@@ -577,8 +577,8 @@
 40	volverá	volver	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	38	ccomp	_	_
 41	a	a	ADP	IN	_	42	mark	_	_
 42	aumentar	aumentar	VERB	VB	VerbForm=Inf	40	xcomp	_	_
-43	de	de	ADP	IN	ExtPos=ADV	42	advmod	_	_
-44	nuevo	nuevo	ADJ	JJ	Gender=Masc|Number=Sing	43	fixed	_	_
+43	de	de	ADP	IN	_	44	case	_	_
+44	nuevo	nuevo	ADJ	JJ	Gender=Masc|Number=Sing	42	obl	_	_
 45	este	este	DET	DT	Gender=Masc|Number=Sing|PronType=Dem	46	det	_	_
 46	año	año	NOUN	NN	Gender=Masc|Number=Sing	42	obl:tmod	_	SpaceAfter=No
 47	.	.	PUNCT	.	PunctType=Peri	4	punct	_	_
@@ -2021,9 +2021,9 @@
 10	"	"	PUNCT	``	PunctType=Quot	19	punct	_	SpaceAfter=No
 11	Ey	ey	X	UH	_	19	vocative	_	SpaceAfter=No
 12	,	,	PUNCT	,	PunctType=Comm	11	punct	_	_
-13	por	por	ADP	IN	_	19	discourse	_	_
-14	cierto	cierto	NOUN	NN	Gender=Masc|Number=Sing	13	fixed	_	SpaceAfter=No
-15	,	,	PUNCT	,	PunctType=Comm	13	punct	_	_
+13	por	por	ADP	IN	_	14	case	_	_
+14	cierto	cierto	NOUN	NN	Gender=Masc|Number=Sing	19	discourse	_	SpaceAfter=No
+15	,	,	PUNCT	,	PunctType=Comm	14	punct	_	_
 16	¿	¿	PUNCT	.	PunctSide=Ini|PunctType=Qest	19	punct	_	SpaceAfter=No
 17	os	tú	PRON	SE	Case=Acc,Dat|Number=Plur|Person=2|PrepCase=Npr|PronType=Prs	19	compound:prt	_	_
 18	habéis	haber	AUX	VBC	Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin	19	aux	_	_
@@ -2856,9 +2856,9 @@
 7	países	país	NOUN	NN	Gender=Masc|Number=Plur	23	nsubj	_	_
 8	y	y	CCONJ	CC	_	14	cc	_	SpaceAfter=No
 9	,	,	PUNCT	,	PunctType=Comm	8	punct	_	_
-10	en	en	ADP	IN	_	14	discourse	_	_
-11	especial	especial	NOUN	NN	Number=Sing	10	fixed	_	SpaceAfter=No
-12	,	,	PUNCT	,	PunctType=Comm	10	punct	_	_
+10	en	en	ADP	IN	_	11	case	_	_
+11	especial	especial	NOUN	NN	Number=Sing	14	discourse	_	SpaceAfter=No
+12	,	,	PUNCT	,	PunctType=Comm	11	punct	_	_
 13	grandes	grande	ADJ	JJ	Gender=Masc|Number=Plur	14	amod	_	_
 14	emisores	emisor	NOUN	NN	Gender=Masc|Number=Plur	7	conj	_	_
 15	como	como	SCONJ	IN	_	16	case	_	_
@@ -9793,9 +9793,9 @@
 # parallel_id = pud/n01139027
 # text = Por ahora, los analistas dudan a la hora de dar el servicio por muerto.
 # text_en = For now, analysts are hesitant to write off the service for dead.
-1	Por	por	ADP	IN	_	6	discourse	_	_
-2	ahora	ahora	ADV	RB	_	1	fixed	_	SpaceAfter=No
-3	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+1	Por	por	ADP	IN	_	2	case	_	_
+2	ahora	ahora	ADV	RB	_	6	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	,	PunctType=Comm	2	punct	_	_
 4	los	el	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	_	_
 5	analistas	analista	NOUN	NN	Gender=Masc|Number=Plur	6	nsubj	_	_
 6	dudan	dudar	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -16639,8 +16639,8 @@
 15	rebelión	rebelión	NOUN	NN	Gender=Fem|Number=Sing	12	obl:agent	_	SpaceAfter=No
 16	,	,	PUNCT	,	PunctType=Comm	25	punct	_	_
 17	y	y	CCONJ	CC	_	25	cc	_	_
-18	por	por	ADP	IN	_	25	discourse	_	_
-19	tanto	tanto	ADV	RB	PronType=Dem	18	fixed	_	_
+18	por	por	ADP	IN	_	19	case	_	_
+19	tanto	tanto	ADV	RB	PronType=Dem	25	discourse	_	_
 20	que	que	SCONJ	IN	_	25	mark	_	_
 21	unas	uno	DET	DT	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	22	det	_	_
 22	ganancias	ganancia	NOUN	NN	Gender=Fem|Number=Plur	25	nsubj	_	_
@@ -23307,8 +23307,8 @@
 # parallel_id = pud/n02081019
 # text = Por tanto los irritantes signos no desaparecerán completamente: Según los informes de la agencia de noticias dpa, sólo serán activados si, por ejemplo, el artista o el sello discográfico no son miembros de GEMA o no tienen un acuerdo con Youtube.
 # text_en = Therefore the irksome signs will not completely disappear: According to information from the news agency dpa, they will only be activated if, for instance, the artist or record label is not a member of GEMA and does not have an agreement with YouTube.
-1	Por	por	ADP	IN	_	7	discourse	_	_
-2	tanto	tanto	ADV	RB	PronType=Dem	1	fixed	_	_
+1	Por	por	ADP	IN	_	2	case	_	_
+2	tanto	tanto	ADV	RB	PronType=Dem	7	discourse	_	_
 3	los	el	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	_	_
 4	irritantes	irritante	ADJ	JJ	Gender=Masc|Number=Plur	5	amod	_	_
 5	signos	signo	NOUN	NN	Gender=Masc|Number=Plur	7	nsubj	_	_
@@ -24181,8 +24181,8 @@
 15	Anselmi	Anselmi	PROPN	NNP	Gender=Fem|Number=Sing	14	flat:name	_	_
 16	se	él	PRON	SE	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	17	compound:prt	_	_
 17	ocupó	ocupar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
-18	sobre	sobre	ADP	IN	ExtPos=ADV	17	advmod	_	_
-19	todo	todo	NOUN	NN	Gender=Masc|Number=Sing	18	fixed	_	_
+18	sobre	sobre	ADP	IN	_	19	case	_	_
+19	todo	todo	NOUN	NN	Gender=Masc|Number=Sing	17	obl	_	_
 20	de	de	ADP	IN	_	22	case	_	_
 21	los	el	DET	DT	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	22	det	_	_
 22	derechos	derecho	NOUN	NN	Gender=Masc|Number=Plur	17	obl	_	_
@@ -26137,8 +26137,8 @@
 # text = Estaban sobre todo en colinas.
 # text_en = They were primarily on hills.
 1	Estaban	estar	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
-2	sobre	sobre	ADP	IN	ExtPos=ADV	5	advmod	_	_
-3	todo	todo	NOUN	NN	Gender=Masc|Number=Sing	2	fixed	_	_
+2	sobre	sobre	ADP	IN	_	3	case	_	_
+3	todo	todo	NOUN	NN	Gender=Masc|Number=Sing	5	nmod	_	_
 4	en	en	ADP	IN	_	5	case	_	_
 5	colinas	colina	NOUN	NN	Gender=Fem|Number=Plur	1	obl	_	SpaceAfter=No
 6	.	.	PUNCT	.	PunctType=Peri	1	punct	_	_
@@ -26817,8 +26817,8 @@
 22	población	población	NOUN	NN	Gender=Fem|Number=Sing	24	nsubj	_	_
 23	está	estar	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	aux	_	_
 24	formada	formar	VERB	VBN	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	15	acl:relcl	_	_
-25	sobre	sobre	ADP	IN	_	28	discourse	_	_
-26	todo	todo	NOUN	NN	Gender=Masc|Number=Sing	25	fixed	_	_
+25	sobre	sobre	ADP	IN	_	26	case	_	_
+26	todo	todo	NOUN	NN	Gender=Masc|Number=Sing	28	discourse	_	_
 27	por	por	ADP	IN	_	28	case	_	_
 28	inmigrantes	inmigrante	NOUN	NN	Number=Plur	24	obl:agent	_	_
 29	o	o	CCONJ	CC	_	30	cc	_	_

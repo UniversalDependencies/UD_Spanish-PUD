@@ -49,7 +49,7 @@
     <feat name="Degree" value="Pos" upos="ADJ">2</feat><!-- American, Talking -->
     <feat name="Degree" value="Sup" upos="ADJ">5</feat><!-- máxima, pésimo -->
     <feat name="ExtPos" value="ADP" upos="ADP,ADV,VERB">31</feat><!-- a, debido, junto, además, en, De, para -->
-    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,SCONJ,VERB">33</feat><!-- a, Mientras, hoy, per, por, puede, sobre, Claro, Más, Tal -->
+    <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,SCONJ,VERB">30</feat><!-- a, Mientras, hoy, per, por, puede, Claro, Más, Tal, en -->
     <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,CCONJ">9</feat><!-- así, a, o -->
     <feat name="ExtPos" value="SCONJ" upos="ADV,DET,SCONJ,VERB">27</feat><!-- ya, mientras, hasta, como, debido, para, una, En, a, así -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,ADV,AUX,DET,INTJ,NOUN,NUM,PART,PRON,PROPN,PUNCT,SCONJ,VERB,X">67</feat><!-- The, My, News, Really, You, cápita, per, -, American, Anyway -->
@@ -112,12 +112,12 @@
     <dep name="acl">125</dep>
     <dep name="acl:relcl">244</dep>
     <dep name="advcl">182</dep>
-    <dep name="advmod">807</dep>
+    <dep name="advmod">804</dep>
     <dep name="amod">1311</dep>
     <dep name="appos">320</dep>
     <dep name="aux">300</dep>
     <dep name="aux:pass">94</dep>
-    <dep name="case">3783</dep>
+    <dep name="case">3792</dep>
     <dep name="cc">561</dep>
     <dep name="cc:preconj">12</dep>
     <dep name="ccomp">150</dep>
@@ -134,16 +134,16 @@
     <dep name="expl">1</dep>
     <dep name="expl:pass">120</dep>
     <dep name="expl:pv">3</dep>
-    <dep name="fixed">154</dep>
+    <dep name="fixed">145</dep>
     <dep name="flat">1</dep>
     <dep name="flat:name">200</dep>
     <dep name="mark">366</dep>
-    <dep name="nmod">1846</dep>
+    <dep name="nmod">1847</dep>
     <dep name="nsubj">1190</dep>
     <dep name="nsubj:pass">165</dep>
     <dep name="nummod">191</dep>
     <dep name="obj">783</dep>
-    <dep name="obl">1545</dep>
+    <dep name="obl">1547</dep>
     <dep name="obl:agent">62</dep>
     <dep name="obl:arg">53</dep>
     <dep name="obl:tmod">67</dep>
