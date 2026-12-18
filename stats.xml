@@ -48,7 +48,7 @@
     <feat name="Degree" value="Cmp" upos="ADJ,ADV">145</feat><!-- más, mayor, menos, mejores, mejor, mayores, peor, Stranger, menor, menores -->
     <feat name="Degree" value="Pos" upos="ADJ">2</feat><!-- American, Talking -->
     <feat name="Degree" value="Sup" upos="ADJ">5</feat><!-- máxima, pésimo -->
-    <feat name="ExtPos" value="ADP" upos="ADP,ADV,VERB">31</feat><!-- a, debido, junto, además, en, De, para -->
+    <feat name="ExtPos" value="ADP" upos="ADP,ADV,VERB">29</feat><!-- a, debido, junto, además, en, para -->
     <feat name="ExtPos" value="ADV" upos="ADJ,ADP,ADV,SCONJ,VERB">28</feat><!-- a, Mientras, hoy, per, por, puede, Claro, Más, Tal, en -->
     <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,CCONJ">9</feat><!-- así, a, o -->
     <feat name="ExtPos" value="SCONJ" upos="ADV,DET,SCONJ,VERB">27</feat><!-- ya, mientras, hasta, como, debido, para, una, En, a, así -->
@@ -117,7 +117,7 @@
     <dep name="appos">320</dep>
     <dep name="aux">300</dep>
     <dep name="aux:pass">94</dep>
-    <dep name="case">3794</dep>
+    <dep name="case">3797</dep>
     <dep name="cc">561</dep>
     <dep name="cc:preconj">12</dep>
     <dep name="ccomp">150</dep>
@@ -128,17 +128,17 @@
     <dep name="csubj">41</dep>
     <dep name="csubj:pass">16</dep>
     <dep name="dep">3</dep>
-    <dep name="det">3521</dep>
+    <dep name="det">3522</dep>
     <dep name="discourse">90</dep>
     <dep name="dislocated">1</dep>
     <dep name="expl">1</dep>
     <dep name="expl:pass">120</dep>
     <dep name="expl:pv">3</dep>
-    <dep name="fixed">143</dep>
+    <dep name="fixed">137</dep>
     <dep name="flat">1</dep>
     <dep name="flat:name">200</dep>
     <dep name="mark">366</dep>
-    <dep name="nmod">1847</dep>
+    <dep name="nmod">1849</dep>
     <dep name="nsubj">1190</dep>
     <dep name="nsubj:pass">165</dep>
     <dep name="nummod">191</dep>

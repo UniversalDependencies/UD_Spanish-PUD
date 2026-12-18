@@ -14689,10 +14689,10 @@
 # parallel_id = pud/w01052038
 # text = De ese modo, el faraón egipcio se encontró al norte de Amurru, más allá de Qadesh, en Tunip, donde los soldados egipcios no habían estado desde el tiempo de Tutmosis III, casi 120 años antes.
 # text_en = The Egyptian pharaoh thus found himself in northern Amurru, well past Kadesh, in Tunip, where no Egyptian soldier had been seen since the time of Thutmose III almost 120 years earlier.
-1	De	de	ADP	IN	_	9	discourse	_	_
-2	ese	ese	DET	DT	Gender=Masc|Number=Sing|PronType=Dem	1	fixed	_	_
-3	modo	modo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
-4	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+1	De	de	ADP	IN	_	3	case	_	_
+2	ese	ese	DET	DT	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
+3	modo	modo	NOUN	NN	Gender=Masc|Number=Sing	9	discourse	_	SpaceAfter=No
+4	,	,	PUNCT	,	PunctType=Comm	3	punct	_	_
 5	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	faraón	faraón	NOUN	NN	Gender=Masc|Number=Sing	9	nsubj	_	_
 7	egipcio	egipcio	ADJ	JJ	Gender=Masc|Number=Sing	6	amod	_	Proper=True
@@ -23525,11 +23525,11 @@
 # parallel_id = pud/n03001030
 # text = De acuerdo con el programa, ella hablará a las 23:45 p.m.
 # text_en = According to the programme, she will speak at 23.45.
-1	De	de	ADP	IN	ExtPos=ADP	5	case	_	_
-2	acuerdo	acuerdo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	_
-3	con	con	ADP	IN	_	1	fixed	_	_
+1	De	de	ADP	IN	_	2	case	_	_
+2	acuerdo	acuerdo	NOUN	NN	Gender=Masc|Number=Sing	8	obl	_	_
+3	con	con	ADP	IN	_	5	case	_	_
 4	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
-5	programa	programa	NOUN	NN	Gender=Masc|Number=Sing	8	obl	_	SpaceAfter=No
+5	programa	programa	NOUN	NN	Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No
 6	,	,	PUNCT	,	PunctType=Comm	5	punct	_	_
 7	ella	él	PRON	PRP	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	_
 8	hablará	hablar	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
@@ -24082,10 +24082,10 @@
 # parallel_id = pud/n03010012
 # text = De acuerdo con Le Figaro, este gobierno podría liberar hasta 42 millones de euros, de los cuales 15,5 millones irían hacia la seguridad.
 # text_en = According to Le Figaro, this government plan could free up 42 million euros, of which 15.5 million would go towards security.
-1	De	de	ADP	IN	ExtPos=ADP	4	case	_	_
-2	acuerdo	acuerdo	NOUN	NN	Gender=Masc|Number=Sing	1	fixed	_	_
-3	con	con	ADP	IN	_	1	fixed	_	_
-4	Le	le	DET	NNP	Definite=Def|Foreign=Yes|Gender=Masc|Number=Sing|PronType=Art	10	obl	_	Lang=fr
+1	De	de	ADP	IN	_	2	case	_	_
+2	acuerdo	acuerdo	NOUN	NN	Gender=Masc|Number=Sing	10	obl	_	_
+3	con	con	ADP	IN	_	4	case	_	_
+4	Le	le	DET	NNP	Definite=Def|Foreign=Yes|Gender=Masc|Number=Sing|PronType=Art	2	nmod	_	Lang=fr
 5	Figaro	Figaro	PROPN	NNP	Number=Sing	4	flat:name	_	SpaceAfter=No
 6	,	,	PUNCT	,	PunctType=Comm	4	punct	_	_
 7	este	este	DET	DT	Gender=Masc|Number=Sing|PronType=Dem	8	det	_	_
