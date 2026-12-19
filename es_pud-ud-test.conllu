@@ -5389,12 +5389,12 @@
 1	Van	ir	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	a	a	ADP	IN	_	3	mark	_	_
 3	ir	ir	VERB	VB	VerbForm=Inf	1	xcomp	_	_
-4	a	a	ADP	IN	ExtPos=ADP	6	case	_	_
-5	por	por	ADP	IN	_	4	fixed	_	_
+4	a	a	ADP	IN	_	6	case	_	_
+5	por	por	ADP	IN	_	6	case	_	_
 6	todas	todo	NOUN	NN	Gender=Fem|Number=Plur	1	obl	_	_
 7	y	y	CCONJ	CC	_	9	cc	_	_
 8	a	a	SCONJ	IN	_	9	mark	_	_
-9	intentar	intentar	VERB	VB	VerbForm=Inf	6	conj	_	_
+9	intentar	intentar	VERB	VB	VerbForm=Inf	3	conj	_	_
 10	ganar	ganar	VERB	VB	VerbForm=Inf	9	xcomp	_	_
 11	a	a	ADP	IN	_	12	case	_	_
 12	Inglaterra	Inglaterra	PROPN	NNP	Number=Sing	10	obl	_	SpaceAfter=No
