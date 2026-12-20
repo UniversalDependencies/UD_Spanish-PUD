@@ -8071,10 +8071,10 @@
 17	que	que	SCONJ	IN	_	18	case	_	_
 18	pescado	pescado	NOUN	NN	Gender=Masc|Number=Sing	15	obl	_	SpaceAfter=No
 19	,	,	PUNCT	,	PunctType=Comm	26	punct	_	_
-20	a	a	SCONJ	IN	ExtPos=SCONJ	26	mark	_	_
-21	no	no	ADV	RB	Polarity=Neg	20	fixed	_	_
-22	ser	ser	VERB	VB	VerbForm=Inf	20	fixed	_	_
-23	que	que	SCONJ	IN	_	20	fixed	_	_
+20	a	a	SCONJ	IN	_	26	mark	_	_
+21	no	no	ADV	RB	Polarity=Neg	26	advmod	_	_
+22	ser	ser	AUX	VB	VerbForm=Inf	26	cop	_	_
+23	que	que	SCONJ	IN	_	26	mark	_	_
 24	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
 25	humanidad	humanidad	NOUN	NN	Gender=Fem|Number=Sing	26	nsubj	_	_
 26	adopte	adoptar	VERB	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	advcl	_	_
