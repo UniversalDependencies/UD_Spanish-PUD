@@ -5653,9 +5653,9 @@
 # parallel_id = pud/n01078025
 # text = Claro que entiendo que la Alemania actual debe separarse del régimen Nazi.
 # text_en = Of course, I do understand that modern-day Germany must be separated from the Nazi regime.
-1	Claro	claro	ADV	RB	ExtPos=ADV	3	advmod	_	_
-2	que	que	SCONJ	IN	_	1	fixed	_	_
-3	entiendo	entender	VERB	VBC	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+1	Claro	claro	ADV	RB	_	0	root	_	_
+2	que	que	SCONJ	IN	_	3	mark	_	_
+3	entiendo	entender	VERB	VBC	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	1	csubj	_	_
 4	que	que	SCONJ	IN	_	9	mark	_	_
 5	la	el	DET	DT	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
 6	Alemania	Alemania	PROPN	NNP	Gender=Fem|Number=Sing	9	nsubj	_	_
@@ -5669,7 +5669,7 @@
 12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
 13	régimen	régimen	NOUN	NN	Gender=Masc|Number=Sing	9	obl	_	_
 14	Nazi	nazi	ADJ	JJ	Gender=Masc|Number=Sing	13	amod	_	Proper=True|SpaceAfter=No
-15	.	.	PUNCT	.	PunctType=Peri	3	punct	_	_
+15	.	.	PUNCT	.	PunctType=Peri	1	punct	_	_
 
 # newdoc id = n01079
 # sent_id = n01079015
