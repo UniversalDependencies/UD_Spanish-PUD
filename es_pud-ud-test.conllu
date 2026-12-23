@@ -5483,11 +5483,11 @@
 # parallel_id = pud/n01075028
 # text = Era como si estuviese pasando el balón hacia delante y hacia atrás por debajo de tres copas volteadas.
 # text_en = It was as though he was flicking the ball back and forth underneath three upturned cups.
-1	Era	ser	VERB	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
-2	como	como	SCONJ	IN	ExtPos=SCONJ	5	mark	_	_
-3	si	si	ADP	IN	_	2	fixed	_	_
+1	Era	ser	AUX	VBC	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+2	como	como	SCONJ	IN	_	5	mark	_	_
+3	si	si	SCONJ	IN	_	5	mark	_	_
 4	estuviese	estar	AUX	VBC	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	aux	_	_
-5	pasando	pasar	VERB	VBG	VerbForm=Ger	1	advcl	_	_
+5	pasando	pasar	VERB	VBG	VerbForm=Ger	1	csubj	_	_
 6	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
 7	balón	balón	NOUN	NN	Gender=Masc|Number=Sing	5	obj	_	_
 8	hacia	hacia	ADP	IN	_	9	case	_	_
@@ -8291,9 +8291,9 @@
 17	con	con	ADP	IN	_	19	case	_	_
 18	suficiente	suficiente	ADJ	JJ	Number=Sing	19	amod	_	_
 19	fuerza	fuerza	NOUN	NN	Gender=Fem|Number=Sing	16	obl	_	_
-20	como	como	SCONJ	IN	ExtPos=SCONJ	22	mark	_	_
-21	para	para	ADP	IN	_	20	fixed	_	_
-22	crear	crear	VERB	VB	VerbForm=Inf	18	xcomp	_	_
+20	como	como	SCONJ	IN	_	22	mark	_	_
+21	para	para	ADP	IN	_	22	mark	_	_
+22	crear	crear	VERB	VB	VerbForm=Inf	16	advcl	_	_
 23	ondas	onda	NOUN	NN	Gender=Fem|Number=Plur	22	obj	_	_
 24	de	de	ADP	IN	_	25	case	_	_
 25	choque	choque	NOUN	NN	Gender=Masc|Number=Sing	23	nmod	_	SpaceAfter=No
