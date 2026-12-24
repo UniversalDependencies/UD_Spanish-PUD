@@ -4044,8 +4044,8 @@
 # parallel_id = pud/n01054011
 # text = En cuanto se publicaron las fotos oficiales de la fiesta, las redes sociales se llenaron de comentarios y estos fueron negativos.
 # text_en = As soon as the official party photos were released, social media lit up with comments — and they were less than favourable.
-1	En	en	SCONJ	IN	ExtPos=SCONJ	4	mark	_	_
-2	cuanto	cuanto	ADV	WRB	_	1	fixed	_	_
+1	En	en	SCONJ	IN	_	2	case	_	_
+2	cuanto	cuanto	ADV	WRB	_	4	obl	_	_
 3	se	él	PRON	SE	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	4	expl:pass	_	_
 4	publicaron	publicar	VERB	VBC	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	16	advcl	_	_
 5	las	el	DET	DT	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	6	det	_	_
@@ -8536,10 +8536,10 @@
 # parallel_id = pud/n01119019
 # text = Por lo tanto, el resultado no es precisamente genial.
 # text_en = The result, then, is hardly the cat's pyjamas.
-1	Por	por	ADP	IN	_	10	discourse	_	_
-2	lo	él	PRON	DT	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	1	fixed	_	_
-3	tanto	tanto	ADV	RB	PronType=Dem	1	fixed	_	SpaceAfter=No
-4	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+1	Por	por	ADP	IN	_	3	case	_	_
+2	lo	él	PRON	DT	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	3	det	_	_
+3	tanto	tanto	ADV	RB	PronType=Dem	10	discourse	_	SpaceAfter=No
+4	,	,	PUNCT	,	PunctType=Comm	3	punct	_	_
 5	el	el	DET	DT	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	resultado	resultado	NOUN	NN	Gender=Masc|Number=Sing	10	nsubj	_	_
 7	no	no	ADV	RB	Polarity=Neg	10	advmod	_	_
@@ -21611,10 +21611,10 @@
 # parallel_id = pud/w01146099
 # text = Por lo tanto, una teología apropiada se tendría que construir a la luz de su futuro propósito.
 # text_en = A proper theology would therefore have to be constructed in the light of its future goal.
-1	Por	por	ADP	IN	_	9	discourse	_	_
-2	lo	él	PRON	DT	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	1	fixed	_	_
-3	tanto	tanto	ADV	RB	PronType=Dem	1	fixed	_	SpaceAfter=No
-4	,	,	PUNCT	,	PunctType=Comm	1	punct	_	_
+1	Por	por	ADP	IN	_	3	case	_	_
+2	lo	él	PRON	DT	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	3	det	_	_
+3	tanto	tanto	ADV	RB	PronType=Dem	9	discourse	_	SpaceAfter=No
+4	,	,	PUNCT	,	PunctType=Comm	3	punct	_	_
 5	una	uno	DET	DT	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
 6	teología	teología	NOUN	NN	Gender=Fem|Number=Sing	9	nsubj:pass	_	_
 7	apropiada	apropiado	ADJ	JJ	Gender=Fem|Number=Sing|VerbForm=Part	6	amod	_	_
